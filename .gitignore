@@ -1,0 +1,21 @@
+# Ignore everything
+*
+
+# Except .gitignore itself
+!.gitignore
+
+# Except the 3 SB folders
+!SB CHAPITRES/
+!SB CHAPITRES/**
+!SB INTERACTIONS/
+!SB INTERACTIONS/**
+!SB LORE/
+!SB LORE/**
+
+# But still ignore .claude folders inside them
+SB CHAPITRES/.claude/
+SB INTERACTIONS/.claude/
+SB INTERACTIONS/.bmad-core/
+
+# Ignore the nul file (Windows artifact)
+SB INTERACTIONS/nul
