@@ -79,13 +79,24 @@ CONTEXTE (situation avec enjeux physiques/émotionnels)
 
 ### Règle 3 : Amplitudes OBLIGATOIRES (sur 6 interactions)
 
-| Amplitude | Quota MINIMUM |
-|-----------|---------------|
-| **±2** | Au moins **2 choix** sur 12 (les 2 choix × 6 interactions) |
-| **±3** | Au moins **1 choix** sur 12 |
-| **±1 seul** | Maximum **60%** des effets (pas plus de 7 effets ±1 sur 12 choix) |
+**Les amplitudes des 3 ressources principales (Matériel, Équipage, Stabilité) varient selon le niveau :**
 
-**Justification** : Si tous les effets sont ±1, le jeu devient plat. Les amplitudes fortes créent des moments mémorables.
+| Niveau | Plage | Neutre (2 interactions) | Faible (2 interactions) | Fort (2 interactions) |
+|--------|-------|-------------------------|-------------------------|-----------------------|
+| **N0** | −2 à +2 | 0, ±1 | ±1 à ±2 | ±2 |
+| **N1** | −3 à +3 | 0, ±1 | ±2 | ±2 à ±3 |
+| **N2** | −4 à +4 | 0, ±1 | ±2 à ±3 | ±3 à ±4 |
+| **N3** | −5 à +5 | 0, ±1 | ±2 à ±3 | ±4 à ±5 |
+
+**Distribution obligatoire** : Sur 6 interactions, exactement **2 Neutre + 2 Faible + 2 Fort**.
+
+**Escalade narrative** : Les niveaux supérieurs permettent des conséquences plus dramatiques. Un effet ±5 à N3 représente un bouleversement majeur (perte massive, sauvetage héroïque d'envergure).
+
+**Ressources à échelle propre** (NON concernées par le tableau ci-dessus) :
+- **Relation** : échelle propre par niveau (N0: ±1/±2, N1: ±1-2, N2: ±1-2, N3: ±1-3) — voir Règle par niveau de relation
+- **PV** : limites propres par niveau (N0: 0, N1: ≤1, N2: ≤2, N3: ≤2) — voir tableau Quotas
+
+**Justification** : L'escalade des amplitudes par niveau crée une montée en puissance narrative. Les niveaux bas ont des conséquences mesurées ; les niveaux hauts permettent des retournements dramatiques.
 
 ### Règle 4 : Symétrie des enjeux
 
@@ -175,10 +186,11 @@ DISPATCH RESSOURCES
 - [ ] ≥X interactions avec Stabilité (selon tableau niveau)
 - [ ] PV dans les limites (selon tableau niveau)
 
-AMPLITUDES
-- [ ] ≥2 choix avec amplitude ±2
-- [ ] ≥1 choix avec amplitude ±3
-- [ ] ≤60% des effets sont ±1
+AMPLITUDES (ressources principales : Matériel, Équipage, Stabilité)
+- [ ] Distribution 2 Neutre + 2 Faible + 2 Fort respectée
+- [ ] Plage d'amplitude conforme au niveau (N0: ±2, N1: ±3, N2: ±4, N3: ±5)
+- [ ] Aucune ressource principale ne dépasse la plage du niveau
+- [ ] Relation et PV restent dans leurs échelles propres
 
 SYMÉTRIE
 - [ ] Aucun choix avec 3+ ressources face à un choix avec 1 ressource
@@ -364,11 +376,11 @@ INCLURE ce qui justifie chaque variation de ressource.]
 **Effets :**
 | Ressource | Variation | Justification |
 |-----------|-----------|---------------|
-| Stabilité de la Faille | [−3 à +3] | [Pourquoi ?] |
-| Matériel | [−3 à +3] | [Pourquoi ?] |
-| Équipage | [−3 à +3] | [Pourquoi ?] |
-| Relation | [−3 à +3] | [Pourquoi ?] |
-| PV (si applicable) | [−1 à −2] | [Pourquoi ?] |
+| Stabilité de la Faille | [selon plage du niveau] | [Pourquoi ?] |
+| Matériel | [selon plage du niveau] | [Pourquoi ?] |
+| Équipage | [selon plage du niveau] | [Pourquoi ?] |
+| Relation | [selon échelle Relation du niveau] | [Pourquoi ?] |
+| PV (si applicable) | [selon limite PV du niveau] | [Pourquoi ?] |
 
 ---
 
@@ -382,11 +394,11 @@ INCLURE ce qui justifie chaque variation de ressource.]
 **Effets :**
 | Ressource | Variation | Justification |
 |-----------|-----------|---------------|
-| Stabilité de la Faille | [−3 à +3] | [Pourquoi ?] |
-| Matériel | [−3 à +3] | [Pourquoi ?] |
-| Équipage | [−3 à +3] | [Pourquoi ?] |
-| Relation | [−3 à +3] | [Pourquoi ?] |
-| PV (si applicable) | [−1 à −2] | [Pourquoi ?] |
+| Stabilité de la Faille | [selon plage du niveau] | [Pourquoi ?] |
+| Matériel | [selon plage du niveau] | [Pourquoi ?] |
+| Équipage | [selon plage du niveau] | [Pourquoi ?] |
+| Relation | [selon échelle Relation du niveau] | [Pourquoi ?] |
+| PV (si applicable) | [selon limite PV du niveau] | [Pourquoi ?] |
 
 ---
 
@@ -420,8 +432,9 @@ INCLURE ce qui justifie chaque variation de ressource.]
 
 ### ⚠️ Par niveau (vérification en lot après les 6 interactions)
 
-- [ ] ≥2 choix avec amplitude ±2 sur le niveau
-- [ ] ≥1 choix avec amplitude ±3 sur le niveau
+- [ ] Distribution 2 Neutre + 2 Faible + 2 Fort respectée sur le niveau
+- [ ] Amplitudes des ressources principales dans la plage du niveau (N0: ±2, N1: ±3, N2: ±4, N3: ±5)
+- [ ] Relation et PV dans leurs échelles propres
 - [ ] ≥50% des choix affectent 2+ ressources
 - [ ] ≥3 archétypes de péripéties différents utilisés
 - [ ] Fermeture possible (Rel −1) : N0=80%, N1=60%, N2=40%, N3=20%
@@ -435,21 +448,37 @@ INCLURE ce qui justifie chaque variation de ressource.]
 
 ## EXEMPLES DE LOGIQUE RESSOURCES
 
-### ⛔ RÈGLE OBLIGATOIRE : EFFETS MULTI-RESSOURCES ET AMPLITUDES VARIÉES
+### ⛔ RÈGLE OBLIGATOIRE : EFFETS MULTI-RESSOURCES ET AMPLITUDES PAR NIVEAU
 
 **Chaque interaction DOIT affecter PLUSIEURS ressources.** Une interaction "Relation seule" est INTERDITE.
 
-**L'amplitude va de −3 à +3. Utiliser TOUTE la gamme est OBLIGATOIRE sur un niveau.**
+**L'amplitude des ressources principales (Matériel, Équipage, Stabilité) varie selon le niveau. Utiliser TOUTE la gamme du niveau est OBLIGATOIRE.**
 
-- ±1 = effet mineur (ne pas en abuser)
-- ±2 = effet significatif (≥3 par niveau)
-- ±3 = effet majeur (≥1 par niveau)
+#### Plages d'amplitude par niveau (ressources principales)
 
-| Amplitude | Signification | Exemple |
-|-----------|---------------|---------|
-| **±1** | Effet mineur | Un outil cassé, une personne sauvée |
-| **±2** | Effet significatif | Plusieurs outils perdus, deux personnes sauvées |
-| **±3** | Effet majeur | Perte massive, sauvetage héroïque de plusieurs personnes |
+| Niveau | Plage | Neutre (0, ±1) | Faible (mid-range) | Fort (near max) |
+|--------|-------|----------------|---------------------|-------------------|
+| **N0** | −2 à +2 | 0, ±1 | ±1 à ±2 | ±2 |
+| **N1** | −3 à +3 | 0, ±1 | ±2 | ±2 à ±3 |
+| **N2** | −4 à +4 | 0, ±1 | ±2 à ±3 | ±3 à ±4 |
+| **N3** | −5 à +5 | 0, ±1 | ±2 à ±3 | ±4 à ±5 |
+
+**Distribution obligatoire sur 6 interactions** : 2 Neutre + 2 Faible + 2 Fort.
+
+#### Signification narrative des amplitudes
+
+| Catégorie | Signification | Exemple N1 | Exemple N3 |
+|-----------|---------------|------------|------------|
+| **Neutre** | Effet mineur ou nul | Un outil légèrement abîmé (±1) | Une égratignure, un objet déplacé (±1) |
+| **Faible** | Effet significatif | Plusieurs outils perdus (±2) | Équipement détruit, équipe blessée (±2-3) |
+| **Fort** | Effet majeur / dramatique | Perte critique, sauvetage héroïque (±3) | Catastrophe totale, renversement d'envergure (±4-5) |
+
+#### Échelles propres (NON concernées par le tableau ci-dessus)
+
+| Ressource | N0 | N1 | N2 | N3 |
+|-----------|----|----|----|----|
+| **Relation** | ±1 (rarement ±2) | ±1-2 | ±1-2 | ±1-3 |
+| **PV** | 0 | ≤1 | ≤2 | ≤2 |
 
 ---
 

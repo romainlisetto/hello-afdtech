@@ -9,8 +9,8 @@
 
 ## CONDENSÉ DES RÈGLES D'ÉCRITURE (pour le Conteur)
 
-> Ce bloc remplace la lecture de TEMPLATE_INTERACTION.md + STYLE_ECRITURE.md.
-> Le Conteur n'a PAS besoin d'ouvrir d'autres fichiers.
+> Ce bloc remplace la lecture de STYLE_ECRITURE.md.
+> Le Conteur charge ce brief + `GABARIT_INTERACTION.md` (structure de sortie). Pas d'autres fichiers.
 
 ### Structure d'une interaction
 
@@ -48,6 +48,36 @@ INFORMATIONS GÉNÉRALES (ID, lieu, fil rouge, émotion)
 15. **Prose incarnée** — Le texte met le joueur DANS un corps, pas devant un décor. "Le rouge te gifle les yeux" ≠ "L'éclairage rouge pulse"
 16. **Tempo varié** — N1 = lent/immersif, N3 = accéléré, N4 = sec. Pas 4 blocs de densité identique. Chaque narration appelle la suivante (voir Tonalité d'écriture ci-dessous)
 17. **Textures/accidents** — ≥1 détail "imparfait mais vrai" par interaction (détail intrus, comparaison décalée, micro-moment). Le texte doit avoir des aspérités humaines
+
+### Guide de craft — comment écrire (condensé de STYLE_ECRITURE.md)
+
+**Prose incarnée** — Le joueur est DANS un corps, pas devant un décor.
+- ❌ "L'éclairage rouge pulse contre les parois du couloir cargo." → le joueur *regarde*
+- ✅ "Le rouge te gifle les yeux à chaque pulsation. Tes jambes ne bougent pas." → le joueur *subit*
+
+**Tempo par narration** — Varier la densité, pas 4 blocs identiques :
+
+| Narration | Tempo | Concrètement |
+|-----------|-------|-------------|
+| N1 | Lent / immersif | Phrases longues, subordonnées, plusieurs sens. On installe le joueur. |
+| N2 | Variable | Dépend de l'entrée du passif. Parole = accélère, silence = reste lent. |
+| N3 | Accéléré | Phrases plus courtes, élément nouveau, moins de description, plus de mouvement. |
+| N4 | Sec / tendu | Phrases courtes autorisées. Corps du passif réagit. Chaque mot compte. |
+
+**Accroche** — Chaque narration finit sur un fil qui tire vers la suivante (son, mouvement, regard, geste interrompu). Pas un cliffhanger artificiel.
+
+**Structure des conséquences** — 4 éléments obligatoires :
+1. L'action du joueur (ce qu'il fait suite au choix)
+2. La réaction du personnage passif (il parle, bouge, réagit)
+3. L'impact visible (ce qui a changé concrètement — corps, équipement, lieu)
+4. Une image de fin concrète (un personnage PART ou les deux s'INSTALLENT dans un état stable — pas de phrase flottante)
+
+**Textures/accidents** — ≥1 par interaction. 5 techniques :
+- *Détail intrus* : un truc absurde que le cerveau fixe sous stress ("ses lacets sont défaits, les deux pieds")
+- *Comparaison décalée* : image précise et tordue ("la concentration d'un chirurgien qui aurait trop bu")
+- *Phrase inachevée* : un geste/mot coupé par un événement, pas par un tiret
+- *Micro-moment* : 8-12 mots de perception pure, sans enjeu ("L'air sent le métal chaud et tes mains tremblent")
+- *Détail physique absurde* : ce que personne ne remarquerait sauf le joueur dans ce corps ("Il a de la suie sur le nez et n'en sait rien")
 
 ### Règles des dilemmes
 
@@ -154,6 +184,17 @@ Le personnage actif est toujours tutoyé : "Tu entres...", "Tu ressens..."
 
 **Règle** : Si Stabilité varie, un portail doit s'ouvrir/fermer dans la narration. Pas de lien avec l'émotion.
 
+### Amplitudes par niveau (ressources principales : Matériel, Équipage, Stabilité)
+
+| Niveau | Plage | Distribution (6 interactions) |
+|--------|-------|-------------------------------|
+| **N0** | −2 à +2 | 2 Neutre (0,±1) + 2 Faible (±1-2) + 2 Fort (±2) |
+| **N1** | −3 à +3 | 2 Neutre (0,±1) + 2 Faible (±2) + 2 Fort (±2-3) |
+| **N2** | −4 à +4 | 2 Neutre (0,±1) + 2 Faible (±2-3) + 2 Fort (±3-4) |
+| **N3** | −5 à +5 | 2 Neutre (0,±1) + 2 Faible (±2-3) + 2 Fort (±4-5) |
+
+**Relation** et **PV** : échelles propres (voir tableaux ci-dessus), non concernées par cette distribution.
+
 ---
 
 ## PERSONNAGE ACTIF - Résumé
@@ -221,6 +262,7 @@ Le personnage actif est toujours tutoyé : "Tu entres...", "Tu ressens..."
 | [TRAU_ / SECR_ / PASS_ / etc.] | [code élément] | [comment l'utiliser] |
 
 **Quotas cibles** : Matériel ≥[X]/6, Équipage ≥[X]/6, Stabilité ≥[X]/6, PV ≤[X]/6
+**Distribution amplitudes** : 2 Neutre + 2 Faible + 2 Fort (plage N[X] : −[max] à +[max])
 
 ---
 
@@ -345,26 +387,36 @@ Le personnage actif est toujours tutoyé : "Tu entres...", "Tu ressens..."
 
 > ⚠️ Supprimer les blocs non pertinents. Garder UNIQUEMENT le niveau concerné.
 
-**SI NIVEAU 0-1 (Retenue) :**
+**SI NIVEAU 0 (Découverte) :**
 - Insister sur les non-dits, les amorces, les indices
 - Les personnages se découvrent — pas de familiarité excessive
 - Les secrets sont EFFLEURÉS, jamais nommés
 - Les dialogues sont prudents, les gestes mesurés
 - L'émotion vient de ce qu'on DEVINE, pas de ce qu'on dit
-- Les conséquences sont mesurées (±1 dominant, rares ±2)
+- Amplitudes ressources principales : plage −2 à +2 (2 Neutre + 2 Faible + 2 Fort)
+- Les conséquences restent contenues — pas de bouleversement dramatique
+
+**SI NIVEAU 1 (Rapprochement) :**
+- Les barrières commencent à tomber, on teste les limites
+- Les sujets deviennent plus sensibles
+- Premières vraies frictions ou complicités
+- Amplitudes ressources principales : plage −3 à +3 (2 Neutre + 2 Faible + 2 Fort)
+- Les conséquences montent en intensité — des effets ±2 à ±3 apparaissent
 
 **SI NIVEAU 2 (Confrontation) :**
 - Les masques craquent — les personnages disent ce qu'ils pensent
 - Les failles sont VISIBLES et NOMMÉES
 - Le personnage passif peut challenger directement l'actif
-- Les conséquences physiques sont plus lourdes (±2 fréquent)
+- Amplitudes ressources principales : plage −4 à +4 (2 Neutre + 2 Faible + 2 Fort)
+- Les conséquences physiques sont lourdes — des effets ±3 à ±4 courants
 - Les silences sont rompus — ce qui était effleuré est maintenant SUR LA TABLE
 
 **SI NIVEAU 3 (Catharsis) :**
 - Plus aucune barrière — les secrets sont révélés ou explosent
 - L'intensité physique est maximale (combat possible en Haine, intimité en Amour)
 - Les répliques sont des déclarations, des aveux, des ultimatums
-- Les conséquences sont extrêmes (±3 attendu, PV possible)
+- Amplitudes ressources principales : plage −5 à +5 (2 Neutre + 2 Faible + 2 Fort)
+- Les conséquences sont extrêmes — effets ±4 à ±5 attendus, PV possible
 - Le lecteur doit être SECOUÉ — pas de demi-mesure
 
 ### Contraintes spécifiques à ce niveau
@@ -408,8 +460,9 @@ Le personnage actif est toujours tutoyé : "Tu entres...", "Tu ressens..."
 - `PERSONNAGES/GAMEPLAY_[PersoPassif].md` (gameplay)
 - `PERSONNAGES/FICHE_VERITE_[PersoActif].md` — ⛔ Consulter AVANT de conceptualiser
 - `PERSONNAGES/FICHE_VERITE_[PersoPassif].md` — ⛔ Consulter AVANT de conceptualiser
-- `TEMPLATE_INTERACTION.md`
-- `STYLE_ECRITURE.md`
+- `TEMPLATE_INTERACTION.md` (règles mécaniques — Phase 1)
+- `GABARIT_INTERACTION.md` (gabarit de sortie — Phase 2)
+- `STYLE_ECRITURE.md` (référence style détaillée)
 - `NIVEAUX_RELATION.md`
 
 ---

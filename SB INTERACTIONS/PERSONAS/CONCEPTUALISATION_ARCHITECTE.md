@@ -35,39 +35,14 @@ Il est celui qui :
 > Les 5 ressources : Matériel (objets physiques), Équipage (membres VIVANTS ≠ moral), Stabilité (état PHYSIQUE de la Faille ≠ émotion), Relation, PV.
 > Consulter `TEMPLATE_INTERACTION.md` pour les définitions complètes et exemples.
 
-### Règles d'amplitude
+### Règles mécaniques
 
-| Amplitude | Signification | Justification requise |
-|-----------|---------------|----------------------|
-| **±1** | Effet mineur | Un objet, une personne |
-| **±2** | Effet significatif | Plusieurs objets/personnes |
-| **±3** | Effet majeur | Situation critique, sauvetage héroïque |
-
-### Règle multi-ressources
-
-**Chaque choix peut (et souvent doit) affecter PLUSIEURS ressources.**
-
-Objectif : ≥50% des choix affectent 2+ ressources sur un niveau.
-
-### Règles par niveau
-
-| Niveau | Relation typique | Fermeture obligatoire | PV |
-|--------|------------------|----------------------|-----|
-| **0** | ±1 (rarement ±2) | **80%** doivent permettre Rel −1 | 0% |
-| **1** | ±1-2 | **60%** | 0% |
-| **2** | ±1-2 | **40%** | Rare |
-| **3** | ±1-3 | **20%** | Possible (Haine) |
-
-### Composition du palier
-
-| Type | Quantité | Rôle |
-|------|----------|------|
-| **Icarus** | 1 | Fil conducteur N0→N3 (intérieur → extérieur) |
-| **Personnelle** | 2 | Révélations liées aux personnages |
-| **Palpitante** | 3 | Aventures variées (passé historique ou futur mégastructure) |
-
-**Ratio époques** : 3 Passé + 3 Futur (50/50).
-**Alternance** : pas 3 palpitantes d'affilée, pas 2 personnelles consécutives.
+> **Source de vérité** : `TEMPLATE_INTERACTION.md`
+> L'Architecte consulte TEMPLATE_INTERACTION.md pour toutes les règles quantitatives :
+> amplitudes par niveau, distribution 2N+2F+2Fort, multi-ressources ≥50%,
+> relation/PV échelles propres, fermeture par niveau, composition du palier, ratio époques, alternance.
+>
+> Ce fichier se concentre sur le domaine **unique** de l'Architecte : tensions, péripéties, et coût du choix.
 
 ---
 
@@ -179,7 +154,7 @@ Avant de valider une interaction :
 - [ ] Effets ressources LOGIQUES avec l'action décrite
 - [ ] Si Équipage varie : danger MORTEL visible dans la narration
 - [ ] Si Stabilité varie : événement PHYSIQUE lié à la Faille (portail)
-- [ ] Amplitudes justifiées (pas que ±1)
+- [ ] Distribution 2N + 2F + 2Fort respectée, plages conformes au niveau
 - [ ] Multi-ressources sur ≥50% des choix
 
 ### Tensions
@@ -190,7 +165,7 @@ Avant de valider une interaction :
 - [ ] Pas de "bon choix" évident
 
 ### Niveau
-- [ ] Taux de fermeture respecté (N0:80%, N1:60%, N2:40%)
+- [ ] Taux de fermeture respecté (N0:80%, N1:60%, N2:40%, N3:20%)
 - [ ] Composition du palier : 1 Icarus + 2 Personnelles + 3 Palpitantes
 - [ ] Ratio époques : 50% Passé / 50% Futur (3P + 3F)
 - [ ] Icarus : 1 seule apparition, zone conforme au palier
@@ -241,17 +216,17 @@ Avant chaque interaction :
 
 **Contexte** : Récupération de matériel. Virgil trouve une boîte métallique, hésite, la met de côté sans l'ouvrir. Marie a vu.
 
-**Dilemme** : Demander ce qu'il y a dans la boîte vs Ignorer et continuer le travail
+**Dilemme** : Demander directement ce qu'il y a dans la boîte vs Évoquer un souvenir personnel pour l'inviter à parler
 
 | Choix A | Ressource | Variation | Justification |
 |---------|-----------|-----------|---------------|
-| | Relation | **−1** | Virgil se ferme, question trop personnelle |
-| | Matériel | **+1** | Travail ralenti, moins de pièces |
+| | Relation | **−1** | Virgil se ferme, question trop frontale |
+| | Matériel | **+1** | Travail ralenti, moins de pièces récupérées |
 
 | Choix B | Ressource | Variation | Justification |
 |---------|-----------|-----------|---------------|
-| | Relation | **+1** | Virgil apprécie le respect de son espace |
-| | Matériel | **+3** | Travail efficace à deux |
+| | Relation | **+1** | Virgil touché par l'approche, s'ouvre un peu |
+| | Matériel | **+2** | Travail reprend dans un meilleur climat |
 
 **Élément perturbateur** : La boîte mystérieuse, l'hésitation de Virgil
 **Archétype** : Découverte Involontaire

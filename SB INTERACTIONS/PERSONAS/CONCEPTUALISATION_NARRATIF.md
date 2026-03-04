@@ -146,6 +146,8 @@ Chaque interaction doit **apprendre quelque chose** sur le personnage passif (ou
 - Une peur, un espoir
 - Une contradiction
 
+**Pour les Palpitantes (passé historique ou futur mégastructure)** : le lieu n'a pas de lien direct avec le personnage, mais ses **réactions** dans la situation révèlent qui il est. Virgil dans une charge de cavalerie montre son calme sous le feu ; Marie face à des inscriptions alien montre son instinct de traductrice. Le contexte est le catalyseur, la révélation vient du comportement.
+
 ### 4. Pas de manichéisme
 
 Les choix ne sont jamais "bien" ou "mal". Les scènes créent des **dilemmes**.

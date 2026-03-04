@@ -162,12 +162,12 @@ Le personnage passif ne peut exprimer ses émotions que par le **corps**. Utilis
 
 | # | Titre | Éléments utilisés | Validation |
 |---|-------|-------------------|------------|
-| 1 | Le cargo | `LORE_CRASH_ICARUS`, `TRAI_VIRGIL_CONTROLE` | [x] |
-| 2 | Le marché | `PLAI_MARIE_LANGUES`, `PASS_MARIE_SANCTUAIRE`, `TRAI_VIRGIL_CONTROLE`, Jenny (tiers) | [x] |
-| 3 | La brèche | `TRAI_MARIE_DOUCEUR`, `TRAI_VIRGIL_CONTROLE`, `LORE_CRASH_ICARUS`, Farah (tiers) | [x] |
-| 4 | Le passage | `TRAI_MARIE_DETECTION`, `TRAI_VIRGIL_SILENCE` | [x] |
-| 5 | La posture | `TRAI_MARIE_DETECTION`, `PLAI_VIRGIL_ENSEIGNER`, `RELA_PERE_FILLE` (invisible), Chuck (tiers) | [x] |
-| 6 | Les débris | `TRAI_VIRGIL_CONTROLE`, `LORE_CRASH_ICARUS` | [x] |
+| 1 | Le cargo | `LORE_CRASH_ICARUS`, `TRAI_VIRGIL_CONTROLE` | [ ] |
+| 2 | Le marché | `PLAI_MARIE_LANGUES`, `PASS_MARIE_SANCTUAIRE`, `TRAI_VIRGIL_CONTROLE`, Jenny (tiers) | [ ] |
+| 3 | La brèche | `TRAI_MARIE_DOUCEUR`, `TRAI_VIRGIL_CONTROLE`, `LORE_CRASH_ICARUS`, Farah (tiers) | [ ] |
+| 4 | Le passage | `TRAI_MARIE_DETECTION`, `TRAI_VIRGIL_SILENCE` | [ ] |
+| 5 | La posture | `TRAI_MARIE_DETECTION`, `PLAI_VIRGIL_ENSEIGNER`, `RELA_PERE_FILLE` (invisible), Chuck (tiers) | [ ] |
+| 6 | Les débris | `TRAI_VIRGIL_CONTROLE`, `LORE_CRASH_ICARUS` | [ ] |
 
 ### Palier 0 - Virgil actif
 
@@ -269,7 +269,7 @@ Le personnage passif ne peut exprimer ses émotions que par le **corps**. Utilis
 ### Rétrospective N0
 
 > À remplir en Phase 3.5.
-> **N0 Marie active** validé le 2026-02-26.
+> ~~N0 Marie active validé le 2026-02-26~~ — RESET le 2026-03-02 (fichier interactions absent du disque, SUIVI incohérent).
 
 ---
 
@@ -283,4 +283,4 @@ Le personnage passif ne peut exprimer ses émotions que par le **corps**. Utilis
 
 ---
 
-*Dernière mise à jour : 2026-02-26 (N0 Marie active validé)*
+*Dernière mise à jour : 2026-03-02 (RESET N0 Marie active — fichier interactions absent, SUIVI remis à zéro)*

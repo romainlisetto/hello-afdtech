@@ -1,63 +1,73 @@
-# AU FOND DU TROU
+# CHAPITRE : Au Fond du Trou
 
 > **Biome** : Toundra
-> **PNJ du chapitre** : Virgil
-> **Mécanique spéciale** : -10 Équipage au début (effondrement), récupérables via sauvetages
-> **Péripéties totales** : 16
-> **Chemin joueur** : 6-8 péripéties
-> **Fins** : 3 (+ 1 mort technique possible)
+> **PNJ** : Virgil
+> **Péripéties** : 15
+> **Actions spéciales** : 4 (hors décompte)
+> **Thème** : Choix impossible, survie, alliance improbable
 
 ---
 
-## CONCEPTION SCÉNARISTIQUE
+## SCHÉMA NARRATIF
 
-### Pattern inspirant
-**Arcs Structurants** : Divergence précoce dès P1 → Cascade (Arc A) + Échelle (Arc B)
+```
+                              P1
+                         (La Chute)
+                            A↓ ↓B
+                              P2
+                        (Deux Chemins)
+                         /            \
+                   ARC A               ARC B
+                 GLAÇARDS            OURSERF
+                      |                  |
+                     P3                 P7
+              (Les Naufragés       (Crocs et
+               de Glace)            Cornes)
+                /       \           /       \
+             P4          P5       P8         P9
+        (L'Arrange-  (L'Affron-  (Murmures  (Face à la
+          ment)       tement)   dans Glace)  Montagne)
+          A↓ ↓B      A↓   ↓B    A↓   ↓B     A↓    ↓B
+            P6       P6   MORT     P10        P10  FIN E
+       (Hors du     (id.) SUB.1 (Le Sentier  (id.) [MORT
+        Territoire)               Dégagé)           ACTIF]
+         /      \                /      \
+        ↓        ↓              ↓        ↓
+       P11      P12            P11      P12
+   (Le Pont de (Le Passage  (Le Pont  (Le Passage
+    Cristal)    Étroit)     de Cristal) Étroit)
+     A↓  ↓B     A↓ ↓B
+     P13  MORT    P13
+    (id.) SUB.2  (id.)
+           |
+          P13
+    (La Poulie Craque !)
+         /          \
+       P14          P15
+  (Reconstruire  (Couper les
+   la Poulie)     Pertes)
+     /     \       /     \
+  FIN A   FIN B  FIN C   FIN D
+```
 
-### Choix structurant (P1)
-- **Question** : Comment réagir à cette catastrophe ?
-- **Arc A** : Sauvetage immédiat des humains ("Nos gens d'abord")
-- **Arc B** : Chercher l'aide des Glaçards ("Ils connaissent ces grottes")
-
-### Difficulté par ressource (par chemin)
-- **Matériel** : Tendu (-2 à -4)
-- **Équipage** : Variable (-10 au départ, +2 à +8 selon sauvetages)
-- **Stabilité Faille** : Neutre (0 à -2)
+**Métriques :**
+- Total péripéties : 15
+- Actions spéciales : 4 (hors décompte)
+- Chemin joueur : 6-8
+- Arcs structurants : 2 (Glaçards / Ourserf)
+- Fins : 5 (A, B, C, D, E)
+- Morts subites : 2
+- Mort personnage actif : 1
 
 ---
 
-## SCHÉMA STRUCTUREL
+## DIFFICULTÉ PAR RESSOURCE
 
-```
-                    P1 : Réveil + CHOIX STRUCTURANT
-                    ═══════════════════════════════
-                         /                    \
-                        /                      \
-            ┌──────────────────┐      ┌──────────────────┐
-            │  ARC A : SAUVETAGE │    │  ARC B : GLAÇARDS  │
-            └──────────────────┘      └──────────────────┘
-                    |                          |
-                 P2-A                       P2-B
-              (Direction)               (Approche)
-                 /    \                    /    \
-            P3-A1    P3-A2            P3-B1    P3-B2
-           (Est)    (Ouest)          (Paix)   (Force)
-              |        |                |        |
-           P4-A1    P4-A2†           P4-B1    P4-B2
-         (Dilemme) (Danger)         (Guide)  (Tension)
-              |        |                \      /
-           P5-A1    P5-A2              P5-B
-         (Sacrifice)(Risque)         (Alliance)
-              \        /                   |
-               \      /                    |
-                P6-A ◄─────────────────────┘
-              (Remontée)
-                   |
-              ┌────┴────┐
-              |         |
-           FIN A     FIN B
-         (Victoire) (Prix payé)
-```
+| Ressource | Niveau | Fourchette |
+|-----------|--------|------------|
+| Matériel | Tendu/Critique | -3 à -9 |
+| Équipage | Critique | -6 à -9 |
+| Stabilité Faille | Neutre | +2 à 0 |
 
 ---
 
@@ -65,511 +75,313 @@
 
 ---
 
-### P1 — RÉVEIL ET CHOIX IMMÉDIAT
+### P1 — La Chute
 
-**Narration 1** (294 car.)
-Le froid te frappe avant même que tu n'ouvres les yeux, s'infiltrant dans tes os avec une morsure brutale. Ta joue repose contre une surface dure et gelée, et chaque inspiration brûle tes poumons comme si tu respirais du verre pilé.
+**Narration 1 :**
+Le craquement arrive d'en dessous, grave comme un coup de tonnerre qui n'en finit pas. Le sol se dérobe sous le convoi et la plaine se fracture en blocs qui basculent les uns après les autres, emportant bêtes et traîneaux dans une chute vertigineuse.
 
-**Narration 2** (289 car.)
-Tu te redresses péniblement au milieu des décombres de l'effondrement, et une main puissante se pose sur ton épaule pour t'aider. Virgil. Le chef de la sécurité t'observe avec son regard d'acier, son visage impassible malgré la situation. "On a perdu du monde, *. Beaucoup de monde."
+**Narration 2 :**
+Tu tombes. L'air glacé te fouette le visage tandis que des morceaux de glace te frôlent dans un vacarme assourdissant. Un Ourserf hurle à côté de toi, ses pattes battant le vide, avant qu'une lame de glace ne l'éventre dans un jaillissement de vapeur chaude.
 
-**Narration 3** (287 car.)
-Autour de vous, les parois cristallines s'élèvent vers une ouverture lointaine, un point bleu dans les ténèbres. Des gémissements résonnent dans l'obscurité — à l'est, des voix humaines, tes compagnons piégés qui appellent à l'aide.
+**Narration 3 :**
+L'impact dans la poudreuse te coupe le souffle. La neige t'avale jusqu'à la taille, amortissant le choc juste assez pour te laisser en vie. Autour de toi, les cris s'éteignent un par un tandis que la poussière de glace retombe dans un silence cotonneux.
 
-**Narration 4** (278 car.)
-Mais à l'ouest, d'autres sons. Des cliquetis métalliques, un langage que tu ne comprends pas mais que tu reconnais — les Glaçards, la caravane de marchands aliens qui vous servait de guide avant l'effondrement. Leurs traîneaux gisent renversés, certains d'entre eux encore vivants.
+**Narration 4 :**
+Virgil émerge d'un tas de neige à deux mètres de toi, se dégage d'un mouvement sec et balaie la zone du regard. Ses yeux évaluent les dégâts avec cette précision froide que tu lui connais. "Debout," lâche-t-il en te tendant la main. "Faut compter les morts avant que la glace ne bouge encore."
 
-**Narration 5** (256 car.)
-Virgil se tourne vers toi, son souffle formant de petits nuages blancs dans l'air. "Deux directions, *. Nos gens à l'est, les Glaçards à l'ouest. Le temps joue contre nous tous, et on ne peut pas se séparer dans ce labyrinthe."
+**Narration 5 :**
+Le tableau est brutal. Des carcasses d'Ourserfs gisent parmi des traîneaux fracassés, leurs entrailles fumant dans l'air gelé. Des corps, humains et Glaçards mêlés, certains immobiles, d'autres gémissant sous les décombres. Très haut au-dessus, la lumière du jour filtre à travers le gouffre béant.
 
-**Narration 6** (198 car.)
-Tu sens le poids de la décision peser sur tes épaules alors que le froid mord ta peau exposée. "Qu'est-ce que tu ferais, toi ?" Virgil secoue la tête. "C'est toi qui décides. Je suis ton arme, pas ta conscience."
-
----
-
-**Option 1 : Se diriger vers les cris humains (Est)**
-- Choix (43 car.) : Aller sauver nos compagnons piégés à l'est
-- Conséquence : Tu hoches la tête vers l'est, là où les cris résonnent. "Nos gens d'abord. On ne laisse personne derrière." Virgil approuve d'un hochement sec. Vous vous mettez en route, progressant avec précaution sur le sol traître tandis que les gémissements deviennent plus distincts à mesure que vous approchez.
-- Effets : Équipage -10
-- → P2-A
-
-**Option 2 : Se diriger vers les Glaçards (Ouest)**
-- Choix (48 car.) : Chercher l'aide des marchands aliens à l'ouest
-- Conséquence (489 car.) : Tu désignes l'ouest d'un geste décidé malgré les protestations muettes dans tes yeux. "Les Glaçards connaissent ces grottes mieux que nous. Avec leur aide, on pourrait sauver tout le monde plus efficacement." Virgil fronce les sourcils — il n'aime pas dépendre d'étrangers — mais finit par acquiescer. "Tactique. Pas mon instinct, mais tactique." Vous vous engagez vers les cliquetis métalliques qui résonnent dans l'obscurité.
-- Effets : Équipage -10
-- → P2-B
+**Narration 6 :**
+"Trois," souffle Virgil en revenant vers toi, la mâchoire serrée. "Trois des nôtres, morts sur le coup." Il lève les yeux vers la trouée lumineuse, loin au-dessus. "C'est par là qu'on sort. Mais d'abord, on décide : on fouille cette épave ou on dégage."
 
 ---
 
-## ARC A — SAUVETAGE HUMAIN
+**Choix A :** "Fouillons les décombres. On aura besoin de tout ce qu'on peut récupérer."
+→ Mène à **P2**
+→ *Effets : Équipage -3, Matériel -1, Acquisition objet (kit de survie récupéré)*
+
+**Choix B :** "On bouge, maintenant. Chaque minute compte."
+→ Mène à **P2**
+→ *Effets : Équipage -3, Matériel -2*
 
 ---
 
-### P2-A — LE CARREFOUR DE GLACE
+### P2 — Deux Chemins
 
-**Narration 1** (298 car.)
-Le passage s'enfonce dans les entrailles de la crevasse comme un intestin gelé, les parois se resserrant jusqu'à vous forcer à progresser en file indienne. Les cris de vos compagnons rebondissent sur les surfaces cristallines, créant des échos trompeurs qui semblent venir de partout et de nulle part à la fois.
+**Conséquence A :**
+Tu fouilles méthodiquement les décombres avec Virgil pendant que les survivants se rassemblent. Sous un traîneau éventré, tu récupères un kit de survie intact, ses sangles encore accrochées à un fragment de coque. Virgil empoche des cordages.
 
-**Narration 2** (267 car.)
-Tu t'arrêtes à une intersection naturelle où deux tunnels s'enfoncent dans des ténèbres différentes. Virgil tend l'oreille, immobile, analysant les sons.
+**Conséquence B :**
+Tu rassembles les survivants en vitesse, laissant les débris derrière toi. L'instinct de Virgil approuve le choix, mais dans la précipitation, du matériel utilisable reste enseveli sous les décombres de glace.
 
-**Narration 3** (256 car.)
-Le chef de la sécurité pointe vers la gauche avec son menton. "Cris proches, trois ou quatre personnes à en juger par les voix." Puis vers la droite, où les sons sont plus faibles mais plus nombreux. "Plus loin, mais six ou sept personnes, peut-être plus."
+**Narration 1 :**
+Les galeries s'ouvrent devant vous comme les veines d'un organisme de cristal. La lumière du soleil, là-haut, ricoche sur les parois translucides et se fragmente en milliers d'éclats qui baignent les cavernes d'une clarté irréelle, blanche et bleutée, presque aveuglante par endroits.
 
-**Narration 4** (234 car.)
-Tu observes les deux tunnels. "Le tunnel de gauche a l'air plus court, non ?" Virgil hausse une épaule. "Plus accessible aussi. Moins de temps dans le froid."
+**Narration 2 :**
+Des colonnes de glace massives s'élèvent du sol au plafond, parcourues de bulles d'air piégées depuis des siècles. Le vent y siffle par intermittence et chaque bourrasque charrie une poussière de cristaux qui scintille dans les rais de lumière comme de la poussière d'étoile.
 
-**Narration 5** (198 car.)
-Le temps presse, tu le sens dans la morsure du froid sur ta peau exposée, dans les tremblements qui commencent à agiter tes mains malgré tes efforts pour les contrôler et rester concentré<e>.
+**Narration 3 :**
+"Beau, hein," murmure Virgil sans ironie. Son souffle forme un nuage blanc qu'il chasse d'un geste. Il désigne deux passages. "À gauche, des traces de patins de traîneaux. Les nomades sont passés par là. À droite, des griffures. Quelque chose de gros, et pas content."
 
-**Narration 6** (167 car.)
-Virgil attend ta décision, son regard d'acier fixé sur toi. "On ne pourra pas revenir pour l'autre groupe à temps. Choisis."
-
----
-
-**Option 1 : Tunnel Est (groupe proche, moins nombreux)**
-- Choix (47 car.) : Sauver le groupe le plus accessible en premier
-- Conséquence (467 car.) : Tu désignes le tunnel de gauche d'un geste ferme. "Le plus proche d'abord. On les sort de là, on évalue, puis on avise pour les autres." Virgil approuve d'un grognement et s'engage dans le passage. Le tunnel est étroit mais praticable, et bientôt vous apercevez une lueur vacillante — une torche de fortune que quelqu'un a réussi à allumer. Des silhouettes frigorifiées vous attendent dans une alcôve.
-- Effets : —
-- → P3-A1
-
-**Option 2 : Tunnel Ouest (groupe lointain, plus nombreux)**
-- Choix (46 car.) : Sauver le groupe le plus nombreux d'abord
-- Conséquence : Tu pointes le tunnel de droite malgré l'obscurité. "Ils sont plus nombreux. Si on doit faire un choix, autant sauver le maximum." Virgil acquiesce. "Logique froide. Allons-y." Le passage est plus long, plus sinueux, et le sol craque sous vos pieds par moments.
-- Effets : —
-- → P3-A2
+**Narration 4 :**
+Tu observes les deux directions. Le passage de gauche est large, ponctué de marques dans la glace et de résidus de fourrure blanche. Celui de droite grimpe en pente douce, ses murs striés de profondes entailles parallèles, comme si un animal massif avait labouré la glace.
 
 ---
 
-### P3-A1 — L'ALCÔVE EST
+**Choix A :** "Allons voir ces survivants. On sera plus forts à plusieurs."
+→ Mène à **P3** (Arc A — Les Glaçards)
 
-**Narration 1** (289 car.)
-Quatre membres de l'équipage se blottissent les uns contre les autres dans l'alcôve naturelle, leurs visages blêmes éclairés par une torche improvisée dont la flamme vacille dangereusement. L'un d'eux lève la tête à votre approche, et tu vois le soulagement envahir instantanément ses traits tirés.
-
-**Narration 2** (267 car.)
-Une femme se détache du groupe et s'avance vers vous en boitant, le bras pressé contre ses côtes. "On pensait qu'on allait mourir gelés dans ce trou." Sa voix est rauque, brisée par le froid et l'attente. Tu lui saisis l'épaule pour la stabiliser contre toi.
-
-**Narration 3** (256 car.)
-Tu l'aides à s'appuyer contre la paroi et examines son état. "Vous allez vous en sortir. On est là." Elle hoche la tête faiblement, les larmes gelant sur ses joues.
-
-**Narration 4** (234 car.)
-Virgil fait le tour du groupe avec une efficacité méthodique, évaluant les blessures et les capacités de chacun à marcher sans aide. "Deux peuvent avancer seuls, deux autres ont besoin de soutien. On peut les déplacer sans trop de difficulté."
-
-**Narration 5** (289 car.)
-Un des survivants te saisit le bras avec une force surprenante pour quelqu'un d'aussi affaibli, ses yeux implorants fixés sur les tiens. "Ma femme est dans l'autre groupe, ceux qu'on entendait appeler de l'autre côté. Je vous en supplie, il faut aller la chercher aussi, je ne peux pas la laisser..."
-
-**Narration 6** (198 car.)
-Virgil te regarde, et pour la première fois, tu perçois quelque chose qui ressemble à de l'hésitation dans ses yeux d'ordinaire si durs et certains. "On n'a pas beaucoup de temps, *."
+**Choix B :** "Les griffures montent. C'est peut-être le chemin vers la surface."
+→ Mène à **P7** (Arc B — L'Ourserf Sauvage)
 
 ---
 
-**Option 1 : Ramener ce groupe d'abord, puis tenter de sauver les autres**
-- Choix (53 car.) : Mettre ces survivants en sécurité avant de risquer plus
-- Conséquence (478 car.) : Tu poses une main ferme sur l'épaule de l'homme. "On les met d'abord en sécurité, puis on retourne chercher les autres. Je te le promets." Il veut protester, mais Virgil l'interrompt d'un regard qui ne souffre aucune discussion. Le retour est lent — les blessés ralentissent la progression — mais sans incident majeur. Quand vous atteignez la zone centrale, les cris de l'autre groupe se sont dangereusement affaiblis.
-- Effets : Équipage +4
-- → P4-A1
+---
 
-**Option 2 : Laisser Virgil avec ce groupe et aller seul<e> chercher les autres**
-- Choix (49 car.) : Se séparer pour tenter de sauver tout le monde
-- Conséquence (489 car.) : Tu te tournes vers Virgil avec une détermination qui ne laisse pas de place au débat. "Reste avec eux. Ramène-les vers la zone de rassemblement. Je vais chercher les autres." Le chef de la sécurité secoue la tête, sa mâchoire serrée. "Je n'aime pas ça, *. Se séparer dans ce labyrinthe..." Mais il voit dans tes yeux que ta décision est prise. "Reviens vivant<e>. C'est un ordre."
-- Effets : Équipage +4
-- → P4-A1
+## ARC A : LES GLAÇARDS
 
 ---
 
-### P3-A2 — LA TRAVERSÉE PÉRILLEUSE
+### P3 — Les Naufragés de Glace
 
-**Narration 1** (298 car.)
-Le tunnel s'étire devant vous, sinueux, vous forçant à avancer presque à l'aveugle dans l'obscurité bleutée. Virgil progresse en tête, ses années d'entraînement polaire guidant chacun de ses mouvements.
+**Narration 1 :**
+Les cliquetis arrivent avant les silhouettes, rebondissant contre les parois de glace en un écho sec et rapide, comme des osselets qu'on agiterait dans un sac de cuir. Virgil lève le poing, signal militaire pour s'arrêter. Vous vous figez.
 
-**Narration 2** (267 car.)
-Le sol change sous vos pieds — la surface devient plus fine, presque translucide, révélant des profondeurs sombres en dessous. Tu ralentis, sentant le danger dans chaque craquement sous tes bottes.
+**Narration 2 :**
+Au détour d'une galerie évasée, vous les trouvez. Une douzaine de Glaçards s'agitent autour de leur traîneau détruit, comprimé sous un bloc de glace tombé du plafond. De petites créatures emmitouflées dans des fourrures givrées, d'où ne dépassent que des yeux luminescents d'un bleu laiteux.
 
-**Narration 3** (256 car.)
-Virgil s'est immobilisé, testant la surface du bout de sa botte. Tu t'accroupis et examines le sol de plus près. "C'est creux en dessous, n'est-ce pas ?" Il acquiesce. "De l'eau. Ou pire."
+**Narration 3 :**
+Un Ourserf mort gît près d'eux, sa fourrure blanche maculée de sang gelé, sa grosse tête ronde affaissée sur le sol, les yeux noirs comme des billes encore ouverts, sa truffe figée dans une dernière expiration. Les Glaçards le contournent, occupés à fouiller leurs provisions.
 
-**Narration 4** (234 car.)
-Les cris des survivants vous parviennent plus clairement, plus proches mais toujours distants de plusieurs dizaines de mètres. "On peut longer le bord où le sol semble plus épais. Ou traverser directement..."
+**Narration 4 :**
+Le plus grand d'entre eux se redresse et pivote vers vous. Il porte des fragments de Sang-de-Faille incrustés dans son plastron de cuir, des éclats de cristal rouge sang qui pulsent d'une chaleur que tu perçois même à cette distance. Son regard se pose sur vos sacs, vos outils.
 
-**Narration 5** (198 car.)
-Virgil te regarde, attendant ta décision. La surface fragile s'étend devant vous, et le temps file.
-
-**Narration 6** (156 car.)
-Le froid mord ta peau, te rappelant que chaque minute d'hésitation rapproche les survivants de l'hypothermie fatale.
+**Narration 5 :**
+Il s'avance en cliquetant fort, un son sec et autoritaire qui fait reculer ses congénères. Ses mains gantées désignent vos réserves, puis ses blessés contre la paroi, puis vos réserves encore. Le message est limpide. Virgil pose la main sur son arme. "Ils veulent notre matos. Pas poliment."
 
 ---
 
-**Option 1 : Traverser directement la zone fragile**
-- Choix (45 car.) : Gagner du temps en coupant au plus court
-- Conséquence : Tu prends une grande inspiration et poses le pied sur la surface translucide. "Pas le temps de contourner. Ils meurent de froid là-bas." Virgil te suit, son poids faisant gémir le sol sous ses pas. Pendant un instant, tout semble tenir — puis un craquement assourdissant déchire le silence. Le sol cède sous tes pieds dans une explosion de fragments. Tu as le temps de voir la main de Virgil se tendre vers toi avant que l'eau ne t'engloutisse.
-- Effets : PV -3
-- → P4-A2
+**Choix A :** "Doucement. On peut trouver un terrain d'entente."
+→ Mène à **P4**
 
-**Option 2 : Longer le bord prudemment**
-- Choix (43 car.) : Contourner par la zone plus solide
-- Conséquence : Tu secoues la tête et désignes le bord du passage où le sol semble plus solide. "On contourne. Ça ne sert à rien d'arriver morts." Virgil approuve et vous vous engagez sur la bordure. Le détour vous coûte de précieuses minutes et du matériel abandonné, mais quand vous atteignez l'autre côté, vous êtes secs et entiers. Les cris sont tout proches.
-- Effets : Matériel -2
-- → P4-A1
+**Choix B :** "On ne leur doit rien. Qu'ils s'écartent."
+→ Mène à **P5**
+
+**[Action spéciale — Marie] :** [Marie déchiffre les cliquetis]
+Marie ferme les yeux, écoute la cadence des sons, et commence à reproduire certains motifs avec sa langue contre son palais. Le chef Glaçard se fige, interloqué. Pour la première fois, ses cliquetis ralentissent.
+→ Mène à **P4** (avec bonus : le chef est disposé à écouter)
 
 ---
 
-### P4-A1 — LE DILEMME IMPOSSIBLE
+### P4 — L'Arrangement
 
-**Narration 1** (298 car.)
-Le tunnel débouche sur une vaste cavité où la situation te frappe. Deux groupes de survivants sont piégés, séparés par un gouffre béant que l'effondrement a creusé.
+**Narration 1 :**
+Tu lèves les mains, paumes ouvertes, et tu avances d'un pas mesuré. Le chef Glaçard t'observe, ses yeux laiteux plissés sous la capuche de fourrure. Les cliquetis de la tribu se font plus bas, hésitants, comme un murmure dans une langue que tu ne comprends pas.
 
-**Narration 2** (267 car.)
-D'un côté, trois personnes agrippées à une corniche instable. De l'autre, cinq silhouettes immobiles, trop faibles pour appeler mais dont tu vois encore les respirations former de minuscules nuages blancs.
+**Narration 2 :**
+Par gestes, tu désignes les blessés Glaçards, puis tes provisions, puis le plafond de glace. Le message que tu essaies de transmettre : "On est tous coincés en bas. Autant s'entraider." Le chef penche la tête, émet un cliquetis long et grave qui résonne dans la galerie.
 
-**Narration 3** (278 car.)
-Virgil évalue la situation. "Le pont qui reliait les deux côtés s'est effondré. On peut atteindre un groupe ou l'autre, mais pas les deux avant que l'hypothermie ne fasse son travail."
+**Narration 3 :**
+Virgil se rapproche, la voix basse. "Ils sont une douzaine, armés de lames de glace. On pourrait les prendre, mais ce serait idiot." Il jette un œil aux provisions étalées devant toi. "La question, c'est combien on lâche. Trop, et c'est nous qui crevons de froid."
 
-**Narration 4** (234 car.)
-L'homme dont la femme fait partie de l'autre groupe te fixe avec des yeux qui t'implorent sans un mot, sa détresse palpable dans chaque fibre de son être. Tu cherches une autre solution, n'importe laquelle qui te permettrait de ne pas avoir à choisir.
-
-**Narration 5** (198 car.)
-Virgil pose une main sur ton épaule. "On y va, *. Décide."
-
-**Narration 6** (167 car.)
-Le froid te mord les doigts tandis que tu prends ta décision.
+**Narration 4 :**
+Le chef pointe du doigt tes rations, puis le kit médical, puis les cordages. Il veut tout. Ses guerriers se resserrent, leurs lames de glace translucide brillant dans la lumière réfractée. Ce n'est pas une menace ouverte, pas encore, mais la tension monte d'un cran dans la galerie scintillante.
 
 ---
 
-**Option 1 : Sauver le groupe de trois (plus accessible)**
-- Choix (47 car.) : Aller vers ceux qui peuvent encore se déplacer
-- Conséquence (498 car.) : Tu désignes le groupe de trois, celui qui s'accroche encore à leur corniche avec une énergie désespérée. "Ceux-là. Ils peuvent nous aider pour la suite si on les atteint à temps." L'homme s'effondre à genoux, un sanglot silencieux secouant ses épaules tandis que tu détournes le regard pour ne pas croiser le sien. Virgil te suit sans un mot, et vous entamez la périlleuse traversée vers les survivants qui tendent leurs bras vers vous avec l'espoir de la délivrance.
-- Effets : Équipage +3, Relation -2
-- → P5-A1
+**Choix A :** "On partage équitablement. Moitié pour eux, moitié pour nous."
+→ Mène à **P6**
+→ *Effets : Matériel -2, Équipage -1 (un blessé Glaçard-humain meurt pendant l'échange)*
 
-**Option 2 : Sauver le groupe de cinq (plus nombreux)**
-- Choix (45 car.) : Aller vers le groupe le plus nombreux
-- Conséquence : Tu pointes le groupe de cinq, même s'ils semblent plus faibles et plus difficiles à atteindre. "On sauve le maximum." L'homme lève les yeux vers toi — sa femme fait partie de ce groupe. Virgil acquiesce. Vous vous engagez vers eux tandis que les trois autres hurlent votre nom.
-- Effets : Équipage +5, Relation -1
-- → P5-A1
+**Choix B :** "Le minimum vital. Assez pour soigner leurs blessés, pas plus."
+→ Mène à **P6**
+→ *Effets : Matériel -1, Équipage -1*
 
----
-
-### P4-A2 — LA CHUTE DANS LE NOIR (MORT POSSIBLE)
-
-**Narration 1** (298 car.)
-L'eau t'engloutit, paralysant tes muscles instantanément. Le froid est si intense qu'il ressemble à une brûlure, chaque nerf de ton corps hurlant.
-
-**Narration 2** (278 car.)
-Tu bats des bras, incapable de distinguer le haut du bas. Quelque chose agrippe ton bras — la main de Virgil — et te tire vers la surface.
-
-**Narration 3** (267 car.)
-Tu émerges en hoquetant, crachant de l'eau tandis que Virgil te hisse hors du trou béant. Il t'allonge sur la surface solide, son visage marqué par l'inquiétude.
-
-**Narration 4** (189 car.)
-Tu grelotes si violemment que tes dents claquent sans que tu puisses les contrôler. "F-froid..." C'est tout ce que tu parviens à articuler entre deux claquements.
-
-**Narration 5** (234 car.)
-Virgil retire sa propre veste sans la moindre hésitation et l'enroule autour de tes épaules tremblantes. "Tu vas tenir, *. On continue. C'est la seule façon de survivre à l'hypothermie maintenant." Son ton ne laisse aucune place au doute.
-
-**Narration 6** (178 car.)
-Les cris des survivants résonnent tout proches. Tu dois choisir : continuer malgré ton état catastrophique, ou laisser Virgil finir seul.
+**[Action spéciale — Marie] :** [Marie — Médiation culturelle]
+Marie s'agenouille et trace un cercle dans la glace avec son doigt, reproduisant un geste que le chef a esquissé plus tôt. Elle place un objet de valeur au centre. Le rituel Glaçard du partage. Le chef émet un cliquetis grave, presque solennel, et dépose à son tour un cristal bleuté qui pulse doucement.
+→ Mène à **P6**
+→ *Effets : Matériel -1, Acquisition objet (Artefact Glaçard — cristal pulsant bleuté)*
 
 ---
 
-**Option 1 : Continuer malgré l'hypothermie naissante**
-- Choix (48 car.) : Avancer vers les survivants malgré le froid mortel
-- Conséquence (498 car.) : Tu te forces à te relever sur des jambes qui menacent de céder à chaque instant, refusant d'abandonner maintenant. Virgil reste à tes côtés comme un roc, prêt à te rattraper si tu tombes. Les survivants apparaissent enfin — six personnes frigorifiées mais vivantes, leurs yeux s'illuminant de soulagement à votre vue. L'un d'eux s'approche pour te soutenir, et ensemble vous entamez le long chemin du retour vers la chaleur.
-- Effets : PV -2, Équipage +6
-- → P5-A2
+### P5 — L'Affrontement
 
-**Option 2 : Laisser Virgil aller seul chercher les survivants** *(★ Option spéciale Virgil)*
-- Choix (52 car.) : Rester récupérer pendant que Virgil les sauve
-- Conséquence (489 car.) : Tu t'adosses à la paroi de glace, ton corps incapable d'aller plus loin dans cet état. "Vas-y... je te ralentis trop." Virgil hésite une fraction de seconde — une éternité pour cet homme d'action — puis acquiesce gravement. "Ne bouge pas d'ici. Je reviens avec eux." Il disparaît dans les ténèbres au pas de course, sa silhouette massive avalée par l'obscurité glaciale. Tu restes là, grelottant, luttant pour rester conscient<e>.
-- Effets : Équipage +6
-- → P5-A2
+**Narration 1 :**
+Le chef Glaçard gronde, un cliquetis bas et rapide qui fait hérisser la fourrure de ses guerriers. Ils se déploient en arc de cercle autour de vous, rapides malgré leur petite taille, leurs lames de glace translucide pointées vers l'avant. Virgil dégaine dans un geste fluide.
 
----
+**Narration 2 :**
+"Derrière moi," ordonne-t-il, et sa voix est redevenue celle du commandant des Dormeurs Blancs. Froide, précise, sans émotion. Les Glaçards hésitent face à l'arme, mais le chef émet un cri strident qui les relance. Ils chargent.
 
-### P5-A1 — LE PRIX DU CHOIX
+**Narration 3 :**
+Le combat éclate dans la galerie cristalline. Les Glaçards sont agiles, coordonnés, habitués à se battre sur la glace. Leurs lames entaillent l'air en sifflant et leurs petits corps se faufilent sous ta garde avec une rapidité déconcertante. Le sang tache la glace en motifs cramoisis.
 
-**Narration 1** (289 car.)
-Le groupe de survivants se presse contre vous, leurs corps frigorifiés cherchant instinctivement la chaleur humaine pour lutter contre le froid qui les ronge. Certains pleurent silencieusement — de soulagement pour eux-mêmes, de chagrin pour ceux que vous n'avez pas pu sauver et qui restent de l'autre côté.
-
-**Narration 2** (267 car.)
-Virgil organise le groupe avec son efficacité habituelle, vérifiant l'état de chacun et distribuant les maigres ressources qui vous restent pour le chemin du retour. Ses gestes sont précis, méthodiques, sans une once de l'émotion qui te tord les entrailles à cet instant.
-
-**Narration 3** (278 car.)
-Tu t'approches d'une femme qui serre son bras blessé contre sa poitrine, son visage pâle dans la lumière bleutée des parois de glace. "On va vous sortir de là, je vous le promets." Elle hoche la tête faiblement, incapable de parler mais ses yeux exprimant une gratitude qui te serre le coeur.
-
-**Narration 4** (234 car.)
-Derrière vous, le silence a remplacé les cris de ceux que vous avez laissés de l'autre côté du gouffre. Tu ne veux pas penser à ce que ce silence signifie, mais tu sais que tu l'entendras encore longtemps dans tes cauchemars.
-
-**Narration 5** (198 car.)
-Virgil se tourne vers toi, son regard d'acier un peu moins dur qu'à l'ordinaire. "On y va, *. Le chemin vers la surface ne va pas s'ouvrir tout seul. Tu as fait ce qu'il fallait."
-
-**Narration 6** (167 car.)
-Tu hoches la tête et rassembles le groupe d'un geste. "En route. On reste ensemble et on ne laisse plus personne derrière."
+**Narration 4 :**
+Virgil en neutralise trois en autant de secondes, ses mouvements économes et brutaux, mais d'autres arrivent. Ils sont trop nombreux, et le passage se rétrécit. Le chef reste en retrait, ses yeux laiteux fixés sur toi, attendant de voir si tu faibliras.
 
 ---
 
-**Option 1 : Mener le groupe vers la surface**
-- Choix (43 car.) : Prendre la tête pour la remontée finale
-- Conséquence (467 car.) : Tu te places en tête du groupe et commences l'ascension vers la lumière lointaine qui filtre d'en haut. Virgil ferme la marche, veillant sur les traînards et les blessés avec une attention qui dément sa réputation d'homme de glace. La progression est lente mais régulière, chaque pas vous rapprochant de la surface et de la sécurité qui vous attend là-haut.
-- Effets : Matériel -1
-- → P6-A
+**Choix A :** "On perce ! Virgil, on force le passage !"
+→ Mène à **P6**
+→ *Effets : Équipage -2 (pertes dans la mêlée), Matériel -1 (équipement endommagé)*
 
-**Option 2 : Laisser Virgil guider pendant que tu soutiens les blessés**
-- Choix (47 car.) : Rester à l'arrière pour aider les plus faibles
-- Conséquence (456 car.) : Tu cèdes la tête à Virgil et te places parmi les blessés et les plus faibles, offrant ton épaule à ceux qui peinent à avancer par eux-mêmes. Chaque pas est un combat contre la fatigue et le froid qui vous guettent, mais personne n'est abandonné en route. Le chef de la sécurité approuve silencieusement ton choix — c'est exactement ce qu'il aurait fait à ta place.
-- Effets : Relation +1
-- → P6-A
+**Choix B :** "Tenez bon ! On les repousse !"
+→ **MORT SUBITE** — Les Glaçards te submergent par le nombre. Encerclé<e> dans la galerie de glace, tu es taillé<e> en pièces par des dizaines de lames translucides. Le froid achève ce que les lames ont commencé.
 
----
-
-### P5-A2 — SURVIVRE AU FROID
-
-**Narration 1** (287 car.)
-Le groupe de survivants vous entoure maintenant, leurs corps frigorifiés mais vivants formant une masse compacte qui progresse lentement vers la zone de rassemblement. Virgil guide la marche avec son assurance habituelle malgré l'épreuve que vous venez de traverser ensemble.
-
-**Narration 2** (267 car.)
-Tu avances au milieu du groupe, ton corps encore secoué de tremblements incontrôlables après ta chute dans l'eau glacée. Les autres te soutiennent à tour de rôle, te gardant en mouvement, te gardant éveillé<e> malgré la fatigue qui menace de t'engloutir à chaque instant.
-
-**Narration 3** (278 car.)
-Une femme âgée te passe une couverture de survie qu'elle a trouvée dans les débris éparpillés de l'expédition. "Tenez bon, mon petit. On va s'en sortir grâce à vous." Ses mots simples te réchauffent presque autant que le tissu isolant qui t'enveloppe.
-
-**Narration 4** (234 car.)
-Virgil s'approche et pose une main sur ton épaule avec une douceur surprenante venant de lui. "Tu as fait ce qu'il fallait, *. Même la chute dans l'eau. Tu aurais pu mourir, mais grâce à ton courage, ces gens sont vivants."
-
-**Narration 5** (198 car.)
-Tu hoches la tête faiblement, trop épuisé<e> pour répondre mais reconnaissant<e> de ses paroles. La lumière de la surface commence à filtrer d'en haut, de plus en plus proche, de plus en plus prometteuse.
-
-**Narration 6** (156 car.)
-Le groupe accélère le pas malgré la fatigue, attiré par la promesse de la chaleur et de la sécurité qui les attendent là-haut.
+**[Action spéciale — Virgil] :** [Virgil neutralise le chef]
+Virgil se fend de la mêlée avec une explosivité que tu ne lui connaissais pas, franchit les rangs Glaçards et saisit le chef par le col avant que ses gardes ne puissent réagir. Sa lame-kukri émoussée se pose sur la gorge du chef. Le silence tombe. Les Glaçards reculent, cliquetant nerveusement.
+→ Mène à **P6**
+→ *Effets : Équipage -1 (pertes limitées)*
 
 ---
 
-**Option 1 : Puiser dans tes dernières forces pour aider**
-- Choix (46 car.) : Continuer à soutenir les autres malgré l'épuisement
-- Conséquence (456 car.) : Tu refuses de te laisser porter et continues à aider ceux qui en ont besoin, partageant ta chaleur corporelle avec les plus frigorifiés. Chaque pas te coûte un effort surhumain, mais tu avances, tu persistes, tu survis. Quand la lumière de la surface inonde enfin le groupe, tu es encore debout, vacillant<e> mais victorieux<se> face au froid qui a essayé de te tuer.
-- Effets : PV -1, Relation +2
-- → P6-A
+### P6 — Hors du Territoire
 
-**Option 2 : Accepter l'aide et économiser tes forces**
-- Choix (44 car.) : Te laisser soutenir pour survivre au voyage
-- Conséquence (467 car.) : Tu acceptes finalement l'aide qu'on t'offre et te laisses guider par les autres survivants, concentrant ton énergie sur le simple fait de mettre un pied devant l'autre. Virgil approuve silencieusement ta décision — il sait que parfois, accepter l'aide est la forme de courage la plus difficile. Le groupe avance ensemble vers la lumière grandissante au-dessus de vos têtes.
-- Effets : —
-- → P6-A
+**Conséquence (Arrangement — Choix A, partage équitable) :**
+Le chef Glaçard accepte le partage d'un hochement lent. Ses guerriers rangent leurs lames et distribuent les rations à leurs blessés. Un Glaçard te tend un morceau de viande séchée enveloppé dans de la fourrure, un geste maladroit mais sincère. Virgil grommelle mais prend le morceau.
 
----
+**Conséquence (Arrangement — Choix B, minimum vital) :**
+Tu déposes les rations médicales devant le chef et tu recules. Il les examine, cliquète quelque chose d'amer, mais fait signe aux siens de les prendre. Le marché est conclu, mais ses yeux ne te lâchent pas tandis que tu t'éloignes. Virgil murmure : "On ne s'est pas fait des amis."
 
-## ARC B — ALLIANCE GLAÇARDS
+**Conséquence (Affrontement — Choix A, percée) :**
+Tu forces le passage dans le sang et le chaos, enjambant les corps des Glaçards tombés. Le chef a survécu, reculant dans l'ombre avec ses guerriers restants, et ses cliquetis rageurs résonnent longtemps dans les galeries derrière toi. Virgil essuie sa lame sans un mot.
 
----
+**Conséquence (AS Virgil — neutralisation) :**
+Le chef est relâché, vivant mais humilié. Il recule en cliquetant des ordres à sa tribu qui se disperse dans les tunnels latéraux. Virgil rengaine sa kukri. "Ils reviendront pas. Un chef qui s'est fait attraper perd son autorité. C'est pareil chez tous les guerriers."
 
-### P2-B — LA CARAVANE ALIEN
+**Narration 1 :**
+Les galeries s'élèvent en un dédale lumineux de passerelles et de cavernes. La lumière du soleil plonge depuis le gouffre, ricochant de cristal en cristal, et chaque surface scintille dans un camaïeu de bleus et de blancs qui te couperait le souffle si tu n'étais pas en train de grelotter.
 
-**Narration 1** (292 car.)
-Les cliquetis deviennent plus distincts à mesure que vous progressez vers l'ouest, un langage mécanique et rythmé qui résonne contre les parois de glace comme une musique d'un autre monde. Virgil avance avec méfiance à tes côtés, sa main jamais très loin de l'étui de son arme malgré tes regards.
+**Narration 2 :**
+Virgil s'arrête à un embranchement. D'un côté, une arche de glace translucide enjambe un gouffre vertigineux, un pont naturel si fin que la lumière le traverse. De l'autre, un boyau étroit s'enfonce dans la paroi, solide et sombre, d'où s'échappe un courant d'air régulier.
 
-**Narration 2** (289 car.)
-La caravane des Glaçards apparaît au détour d'un passage — une dizaine de créatures trapues enveloppées dans des fourrures épaisses et sombres, leurs visages dissimulés sous des capuches d'où ne dépassent que des yeux luminescents. Des traîneaux chargés de marchandises gisent renversés tout autour d'eux.
-
-**Narration 3** (267 car.)
-L'un des Glaçards se détache du groupe et s'avance vers vous d'une démarche chaloupée, ses cliquetis prenant un rythme différent, plus lent, presque interrogatif comme s'il cherchait à communiquer. Tu as l'impression qu'il t'évalue avec ces yeux qui luisent dans l'ombre.
-
-**Narration 4** (234 car.)
-Tu t'arrêtes à distance respectueuse et lèves les mains en signe de paix. "Nous sommes tombés aussi dans l'effondrement. Nous cherchons un moyen de remonter." Tu mimes un geste ascendant vers le plafond de glace lointain.
-
-**Narration 5** (198 car.)
-Le Glaçard penche la tête sur le côté, ses cliquetis reprenant de plus belle dans un rythme que tu ne parviens pas à déchiffrer. Derrière lui, d'autres membres de la caravane s'approchent prudemment.
-
-**Narration 6** (178 car.)
-Virgil se penche vers toi, sa voix basse et tendue malgré son calme apparent. "Comment veux-tu procéder, * ? Diplomatie ou rapport de force ?"
+**Narration 3 :**
+"Le pont est le chemin le plus direct vers le haut," évalue Virgil en testant la glace du bout de sa botte. "Mais si ça lâche, c'est trois cents mètres de chute. Le tunnel est plus sûr, plus lent." Il te regarde. "Ton choix, *."
 
 ---
 
-**Option 1 : Approche pacifique et collaborative**
-- Choix (48 car.) : Proposer une alliance basée sur l'entraide mutuelle
-- Conséquence (489 car.) : Tu fais un pas en avant avec les mains toujours levées et mimes des gestes universels d'aide — tu pointes vers leurs blessés, puis vers toi-même, puis un geste ascendant vers la surface. Le Glaçard t'observe longuement de ses yeux lumineux, puis émet une série de cliquetis rapides. D'autres membres de la caravane s'avancent, portant des outils et des cordes. Ils comprennent. Ils veulent coopérer avec vous.
-- Effets : —
-- → P3-B1
+**Choix A :** "Le pont. On n'a pas le temps pour le détour."
+→ Mène à **P11**
 
-**Option 2 : Montrer notre force pour négocier**
-- Choix (45 car.) : Établir un rapport de force avant de négocier
-- Conséquence (478 car.) : Tu te redresses de toute ta hauteur et poses la main sur le manche de ton arme — pas de façon menaçante, mais ferme et assurée. "Nous avons ce dont vous avez besoin. Vous avez ce dont nous avons besoin. Simple échange." Le Glaçard émet un cliquetis qui ressemble à un rire sec et grinçant, puis fait un geste vers ses compagnons. Ils se rapprochent, formant un cercle autour de vous. Pas hostile, mais clairement une démonstration.
-- Effets : Relation -1
-- → P3-B2
+**Choix B :** "Le tunnel. On ne prend plus de risques inutiles."
+→ Mène à **P12**
 
 ---
 
-### P3-B1 — COOPÉRATION NAISSANTE
+---
 
-**Narration 1** (289 car.)
-Les Glaçards s'activent avec une efficacité qui te surprend, leurs petites mains griffues déployant des cordes et des crampons comme s'ils avaient fait cela toute leur vie dans ces profondeurs glacées. L'un d'eux — peut-être leur chef — te fait signe de le suivre vers un tunnel dissimulé.
-
-**Narration 2** (267 car.)
-Tu t'engages à sa suite avec Virgil sur tes talons, toujours vigilant malgré l'apparente coopération de nos hôtes. Le Glaçard guide te conduit à travers un dédale de passages que tu n'aurais jamais trouvés seul<e>, des raccourcis taillés dans la glace qui semblent anciens et bien entretenus.
-
-**Narration 3** (278 car.)
-Le chef Glaçard s'arrête devant une paroi et émet une série de cliquetis complexes comme s'il priait ou invoquait quelque chose. Un autre membre de la caravane s'approche, portant un objet qui brille faiblement — un artefact pulsant d'une lueur bleutée qu'il te tend avec révérence.
-
-**Narration 4** (234 car.)
-Tu hésites un instant, puis acceptes l'objet avec précaution et respect. Il est froid au toucher, mais d'un froid différent — vivant, presque vibrant entre tes doigts comme un coeur minuscule. "Merci," dis-tu sincèrement, même si tu ignores leur langage.
-
-**Narration 5** (198 car.)
-Virgil observe l'échange avec une expression difficile à lire. "Je crois qu'ils te font confiance, *. C'est rare. Ces créatures sont réputées pour leur méfiance envers les étrangers."
-
-**Narration 6** (167 car.)
-Le chef Glaçard pointe vers un tunnel ascendant et émet un cliquetis qui sonne comme une invitation chaleureuse à le suivre.
+## ARC B : L'OURSERF SAUVAGE
 
 ---
 
-**Option 1 : Demander à rejoindre d'abord les survivants humains**
-- Choix (51 car.) : Leur demander de nous guider vers nos compagnons perdus
-- Conséquence (489 car.) : Tu mimes des silhouettes humaines, puis pointes dans la direction d'où venaient les cris de tes compagnons plus tôt. Le chef Glaçard semble comprendre immédiatement et émet une série de cliquetis rapides à ses congénères. Deux d'entre eux se détachent du groupe et te font signe de les suivre. Ils connaissent ces tunnels comme leur poche — en quelques minutes, vous atteignez une zone où des membres de l'équipage attendent, frigorifiés mais vivants.
-- Effets : Équipage +5, Acquisition d'objet
-- → P4-B1
+### P7 — Crocs et Cornes
 
-**Option 2 : Suivre les Glaçards directement vers la surface**
-- Choix (47 car.) : Leur faire confiance pour la route la plus rapide
-- Conséquence (467 car.) : Tu hoches la tête et fais signe au chef Glaçard de montrer le chemin vers la sortie. Il émet ce qui ressemble à un gazouillis satisfait et s'engage dans le tunnel ascendant, la caravane se reformant derrière lui avec une discipline surprenante. Vous progressez rapidement, bien plus vite que si vous aviez cherché seuls. La lumière de la surface se rapproche à chaque pas que vous faites.
-- Effets : Acquisition d'objet
-- → P4-B1
+**Narration 1 :**
+Les griffures dans la glace deviennent plus profondes à mesure que vous progressez, des sillons larges comme ta main creusés par quelque chose d'énorme et de puissant. Virgil les suit du doigt, le front plissé. "C'est récent. Très récent."
 
----
+**Narration 2 :**
+La galerie s'ouvre sur une caverne immense baignée de lumière. Des cristaux de glace colossaux jaillissent du sol et du plafond, certains hauts comme des arbres, projetant des prismes de couleur dans toute la salle. Et là, au milieu de cette cathédrale de cristal, une masse blanche et vivante.
 
-### P3-B2 — NÉGOCIATION TENDUE
+**Narration 3 :**
+Un Ourserf. Massif, les flancs couverts d'une fourrure épaisse et blanche. Sa tête ronde pivote vers vous, deux yeux noirs comme des billes humides fixés sur vous sans ciller. Sa truffe morveuse frémit en captant votre odeur. Deux cornes incurvées couronnent son crâne.
 
-**Narration 1** (292 car.)
-Le cercle de Glaçards se resserre légèrement autour de vous, leurs yeux luminescents fixés sur toi avec une intensité qui met tes nerfs à vif malgré tes efforts pour paraître confiant<e>. Le chef émet une série de cliquetis qui sonne comme une question exigeante — ou peut-être une menace voilée.
+**Narration 4 :**
+"Un des nôtres !" lâches-tu en reconnaissant les montures du convoi. Tu fais un pas en avant. Virgil attrape ton bras. "Attends. Regarde." La bête porte des cicatrices anciennes sur les flancs, pas de harnais, pas de marques de selle. Ses muscles roulent sous la fourrure, tendus.
 
-**Narration 2** (267 car.)
-Tu maintiens ta posture ferme sans ciller, refusant de montrer le moindre signe de faiblesse face à ces créatures alien. "Nous avons des compétences médicales, du matériel que vous n'avez pas. Vous connaissez ces grottes. C'est un échange équitable, rien de plus."
+**Narration 5 :**
+L'Ourserf souffle un jet de vapeur par ses naseaux, baisse la tête et gratte la glace avec son sabot dans un crissement qui résonne dans la caverne. Ce n'est pas une monture. C'est un animal sauvage dont le territoire vient d'être chamboulé par l'effondrement, et vous êtes dans son domaine.
 
-**Narration 3** (278 car.)
-Le chef Glaçard s'avance d'un pas supplémentaire, si près que tu peux sentir son souffle — froid, métallique, légèrement acide sur ta peau. Ses cliquetis se font plus bas, presque menaçants. Puis il éclate d'un rire étrange, un son qui ressemble au tintement de glaçons s'entrechoquant.
-
-**Narration 4** (234 car.)
-Virgil relâche imperceptiblement sa posture tendue à côté de toi, mais reste sur ses gardes avec sa vigilance habituelle. "Je crois qu'il nous respecte, *. Ou alors il trouve qu'on a du culot." Tu ne sais pas quelle interprétation te rassure le moins.
-
-**Narration 5** (198 car.)
-Le chef Glaçard fait un geste vers ses compagnons, et le cercle s'ouvre enfin. Il pointe vers ses traîneaux endommagés, puis vers vous. Le message est clair : donnant-donnant.
-
-**Narration 6** (156 car.)
-Tu acquiesces lentement en soutenant son regard. "Marché conclu." Même sans comprendre tes mots, le Glaçard semble satisfait.
+**Narration 6 :**
+La charge arrive sans prévenir. L'Ourserf propulse ses huit cents kilos vers vous, ses cornes fendant l'air dans un mugissement qui fait vibrer les cristaux. Virgil te pousse sur le côté et vous roulez derrière un pilier de glace quand les cornes percutent la paroi dans une explosion de givre.
 
 ---
 
-**Option 1 : Aider à réparer leurs traîneaux en échange de leur aide**
-- Choix (48 car.) : Tenir parole et participer aux réparations d'abord
-- Conséquence (478 car.) : Tu te mets au travail aux côtés des Glaçards, tes mains malhabiles imitant leurs gestes experts pour réparer les traîneaux endommagés par l'effondrement. Virgil observe d'abord en retrait, puis finit par s'y mettre aussi, sa discipline militaire trouvant un écho dans leur efficacité méthodique. Quand le travail est terminé, le chef Glaçard émet un cliquetis satisfait et te tend un objet étrange.
-- Effets : Matériel -1, Acquisition d'objet
-- → P4-B2
+**Choix A :** "Ne bouge pas ! On peut le calmer !"
+→ Mène à **P8**
 
-**Option 2 : Exiger leur aide d'abord avant d'honorer notre part**
-- Choix (50 car.) : Insister pour qu'ils nous guident vers la sortie d'abord
-- Conséquence (489 car.) : Tu secoues la tête et pointes fermement vers le haut. "D'abord la sortie. Ensuite, on vous aide avec vos traîneaux." Le chef Glaçard te fixe longuement de ses yeux luminescents indéchiffrables. Finalement, il émet un cliquetis sec — acceptation ou résignation forcée, impossible à dire — et fait signe à deux de ses compagnons. Ils vous guideront, mais leur attitude a changé. Plus froide, plus distante qu'avant.
-- Effets : Relation -2
-- → P4-B2
+**Choix B :** "Arme-toi ! Il va revenir !"
+→ Mène à **P9**
 
 ---
 
-### P4-B1 — ALLIANCE SCELLÉE
+### P8 — Murmures dans la Glace
 
-**Narration 1** (289 car.)
-Les Glaçards et les survivants humains se retrouvent dans une vaste cavité où la lumière filtre d'en haut à travers des fissures dans le plafond de glace, créant des colonnes de clarté bleutée qui illuminent la scène comme un décor irréel surgi d'un rêve fait de cristal et de lumière.
+**Narration 1 :**
+L'Ourserf recule, secoue sa tête massive et mugit de nouveau, mais il n'a pas encore rechargé. Il piétine la glace, les naseaux dilatés, un filet de morve pendant de sa truffe. Ce n'est pas un prédateur en chasse, c'est un animal territorial terrifié par l'effondrement.
 
-**Narration 2** (267 car.)
-Tu observes les deux groupes se jauger mutuellement avec cette méfiance naturelle qui sépare des espèces qui ne se comprennent pas, mais aussi cette reconnaissance partagée d'avoir survécu au même désastre. Un des Glaçards s'approche d'un blessé humain et lui tend un baume.
+**Narration 2 :**
+Virgil respire fort à côté de toi, son arme dégainée mais baissée. "Si tu veux tenter le coup, fais-le vite. Il nous chargera encore dans quelques secondes." Ses yeux balaient la caverne, évaluant les options.
 
-**Narration 3** (278 car.)
-Virgil se tient à tes côtés, bras croisés, surveillant l'échange avec son attention habituelle de prédateur au repos. "Je n'aurais jamais cru voir ça un jour de ma vie. Des aliens qui soignent des humains dans un trou de glace." Tu perçois presque un sourire dans sa voix.
-
-**Narration 4** (234 car.)
-Le chef Glaçard s'approche de toi et pointe vers le haut avec un geste solennel, émettant une série de cliquetis que tu commences à reconnaître comme un encouragement amical. Il t'invite à le suivre vers ce qui doit être la sortie de cet enfer glacé.
-
-**Narration 5** (198 car.)
-Tu rassembles tout le monde d'un geste large. "On y va. On sort de là ensemble, humains et Glaçards. Personne n'est laissé derrière dans ce trou."
-
-**Narration 6** (167 car.)
-Le groupe hétéroclite se met en marche, une caravane improvisée d'espèces différentes unies par la nécessité de survivre ensemble.
+**Narration 3 :**
+Tu observes la salle. Les cristaux géants projettent des reflets aveuglants quand le soleil les frappe. L'Ourserf cligne des yeux quand un rayon l'atteint, détourne la tête en grognant. De l'autre côté de la caverne, un passage étroit s'enfonce vers le haut, trop petit pour que la bête suive.
 
 ---
 
-**Option 1 : Prendre la tête du convoi avec le chef Glaçard**
-- Choix (48 car.) : Guider le groupe aux côtés de notre allié alien
-- Conséquence (467 car.) : Tu te places en tête avec le chef Glaçard, formant un duo improbable qui ouvre la voie à travers les tunnels glacés de ce labyrinthe souterrain. La progression est lente mais régulière, chaque membre du convoi s'entraidant pour franchir les passages difficiles. Les Glaçards connaissent chaque recoin de ces grottes, et leur guidance est précieuse pour éviter les zones instables.
-- Effets : Équipage +3
-- → P5-B
+**Choix A :** "Les cristaux ! Si on redirige la lumière, on peut l'éblouir et se faufiler."
+→ Mène à **P10**
+→ *Effets : Éq -1 (un membre du groupe trébuche pendant la manœuvre)*
 
-**Option 2 : Fermer la marche avec Virgil pour protéger le groupe**
-- Choix (46 car.) : Rester à l'arrière pour veiller sur les plus faibles
-- Conséquence (456 car.) : Tu laisses les Glaçards guider le convoi et te places à l'arrière avec Virgil, veillant sur les plus faibles et les blessés qui peinent à suivre le rythme. La progression est plus lente ainsi, mais personne n'est abandonné en route vers la surface. Chaque fois qu'un survivant trébuche, tu es là pour le relever et l'encourager à continuer.
-- Effets : Relation +1
-- → P5-B
+**Choix B :** "Recule lentement. Pas de gestes brusques. Montre qu'on n'est pas une menace."
+→ Mène à **P10**
+→ *Effets : PV -1 (l'Ourserf charge une dernière fois, te frôle avant de reculer)*
 
----
-
-### P4-B2 — COOPÉRATION FRAGILE
-
-**Narration 1** (292 car.)
-Le groupe avance dans un silence tendu à travers les tunnels de glace, humains et Glaçards progressant côte à côte mais séparés par une méfiance invisible qui flotte dans l'air glacé. Les créatures respectent leur part du marché en vous guidant, mais leur attitude reste distante et calculée.
-
-**Narration 2** (267 car.)
-Virgil se penche vers toi, sa voix à peine plus qu'un murmure pour ne pas être entendu des autres. "On a perdu leur confiance, *. Ils coopèrent parce qu'ils y ont intérêt, mais ce n'est plus une alliance. C'est juste un contrat froid."
-
-**Narration 3** (278 car.)
-Le tunnel s'élargit, révélant une zone où d'autres membres de l'équipage attendent dans l'obscurité, blottis contre les parois cristallines. Leurs visages s'illuminent en vous voyant apparaître, mais leur soulagement se teinte de méfiance quand ils aperçoivent les Glaçards.
-
-**Narration 4** (234 car.)
-Tu t'avances vers eux avec les mains ouvertes en signe d'apaisement. "Tout va bien. Ils nous aident à sortir de ce trou. Ce sont... des alliés de circonstance." Le mot sonne creux dans ta bouche, mais ils n'ont pas besoin de connaître les détails.
-
-**Narration 5** (198 car.)
-Le chef Glaçard observe l'échange sans rien dire, ses yeux luminescents passant d'un visage humain à l'autre comme s'il évaluait chacun d'entre vous avec attention.
-
-**Narration 6** (167 car.)
-Finalement, il émet un cliquetis bref et pointe vers un passage qui monte. Le message est clair : il est temps de partir.
+**[Action spéciale — Virgil] :** [Virgil sécurise le passage]
+Virgil repère une corniche en surplomb et y grimpe en silence tandis que tu retiens l'attention de la bête. De là-haut, il fait rouler un bloc de glace qui s'écrase devant l'Ourserf dans un fracas qui le fait reculer de six mètres. Le temps que l'animal se remette, vous avez disparu dans le passage.
+→ Mène à **P10**
+→ *Effets : aucune perte*
 
 ---
 
-**Option 1 : Rassembler tout le monde et suivre les Glaçards vers la sortie**
-- Choix (47 car.) : Regrouper les survivants avant de remonter ensemble
-- Conséquence (467 car.) : Tu rassembles les survivants humains et leur expliques rapidement la situation en quelques mots, apaisant leurs craintes du mieux que tu peux avec des gestes rassurants. Les Glaçards attendent avec une patience qui semble calculée, leurs yeux luminescents suivant chacun de tes mouvements. Quand le groupe est enfin prêt, vous vous engagez dans le passage ascendant vers la lumière.
-- Effets : Équipage +4
-- → P5-B
+### P9 — Face à la Montagne
 
-**Option 2 : Rassembler tout le monde et suivre les Glaçards vers la sortie**
-*(Option identique — convergence)*
-- → P5-B
+**Narration 1 :**
+Tu empoignes ce qui te tombe sous la main, un éclat de glace tranchant comme un rasoir, et tu te places face à l'animal. L'Ourserf mugit, l'écho rebondissant dans la cathédrale de cristal. Virgil se positionne sur ton flanc, sa lame-kukri en main. "Vise les pattes. C'est là qu'il est vulnérable."
 
----
+**Narration 2 :**
+La bête charge de nouveau. Le sol tremble sous ses sabots, les cristaux vibrent, et tu vois ses yeux noirs fixés sur toi, sans peur, sans hésitation. Huit cents kilos de muscle et de corne lancés à pleine vitesse dans un couloir de glace.
 
-### P5-B — VERS LA LUMIÈRE
-
-**Narration 1** (289 car.)
-Le passage s'élève en pente douce vers la surface, la lumière devenant plus intense à chaque pas que vous faites ensemble. Les Glaçards maintiennent leur allure régulière en tête, leurs silhouettes trapues se découpant en ombres chinoises contre la clarté grandissante qui promet la fin du cauchemar.
-
-**Narration 2** (267 car.)
-Tu sens l'espoir grandir dans ta poitrine comme une flamme qu'on aurait crue éteinte, un sentiment presque oublié après les heures passées dans les profondeurs gelées de cette crevasse. Autour de toi, les survivants accélèrent le pas malgré leur fatigue, attirés par la promesse du monde extérieur.
-
-**Narration 3** (278 car.)
-Virgil reste vigilant malgré la proximité de la sortie, ses yeux balayant les parois de glace à la recherche de dangers potentiels même maintenant. "On n'est pas encore sortis, *," te rappelle-t-il à voix basse. "C'est quand on se croit en sécurité que les problèmes arrivent."
-
-**Narration 4** (234 car.)
-Le chef Glaçard s'immobilise et se tourne vers toi, émettant une série de cliquetis complexes qui sonnent comme un adieu. Il pointe vers un objet à sa ceinture, puis vers toi, comme s'il voulait te donner quelque chose avant de partir.
-
-**Narration 5** (198 car.)
-Tu t'approches et acceptes ce qu'il te tend — un cristal pulsant d'une lueur étrange et douce, froid mais vibrant de vie entre tes doigts. "Merci pour tout," murmures-tu sincèrement.
-
-**Narration 6** (167 car.)
-Le chef Glaçard incline la tête avec ce qui ressemble à du respect, puis se détourne pour guider sa caravane vers leur propre chemin.
+**Narration 3 :**
+Virgil roule sur le côté et entaille le flanc de la bête au passage. L'Ourserf mugit de douleur mais ne s'arrête pas. Il pivote avec une agilité déconcertante pour sa masse et revient vers toi, tête basse, cornes en avant.
 
 ---
 
-**Option 1 : Saluer les Glaçards et continuer vers la surface**
-- Choix (47 car.) : Remercier nos guides avant que nos chemins se séparent
-- Conséquence (456 car.) : Tu lèves la main en signe de salut tandis que les Glaçards s'éloignent vers leur propre route à travers la glace. Le chef te rend ton geste — un échange muet mais chargé de sens entre deux espèces. Puis tu te tournes vers la sortie et guides ton groupe vers la lumière aveuglante qui vous attend. Les derniers mètres semblent durer une éternité, mais finalement, vous émergez à la surface.
-- Effets : Acquisition d'objet
-- → P6-A
+**Choix A :** "Le passage étroit ! Attire-le là où il ne peut pas charger !"
+→ Mène à **P10**
+→ *Effets : PV -2 (blessures du combat), Éq -1*
 
-**Option 2 : Saluer les Glaçards et continuer vers la surface**
-*(Option identique — convergence vers P6-A)*
-- → P6-A
+**Choix B :** "De front ! Montre-lui qui commande !"
+→ **MORT PERSONNAGE ACTIF** — L'Ourserf te percute de plein fouet. Les cornes t'empalent contre la paroi de glace dans un craquement qui résonne dans toute la caverne. Virgil hurle ton nom.
+→ Mène à **FIN E**
+
+---
+
+### P10 — Le Sentier Dégagé
+
+**Conséquence (P8A — Cristaux) :**
+Tu arraches un cristal de sa base et tu le brandis vers le rayon de soleil. Un flash de lumière blanche frappe l'Ourserf en plein museau. La bête secoue la tête en mugissant et recule, aveuglée. Tu t'engouffres dans le passage pendant qu'elle titube.
+
+**Conséquence (P8B — Retrait) :**
+Tu recules centimètre par centimètre, les yeux baissés, les bras écartés. L'Ourserf s'approche, renifle l'air autour de toi en soufflant des jets de vapeur brûlante. Puis il lance un coup de tête latéral qui t'envoie rouler sur deux mètres avant de s'éloigner en grondant. Le message est clair.
+
+**Conséquence (P9A — Tactique) :**
+Tu attires la bête vers un passage plus étroit où ses cornes raclent les parois. Coincé, l'Ourserf se débat en mugissant tandis que Virgil et toi filez par un conduit latéral. L'animal finit par se dégager et ses mugissements furieux s'estompent dans les galeries.
+
+**Narration 1 :**
+Tu débouches dans une galerie ascendante où le vent souffle en rafales irrégulières, charriant des cristaux de givre qui piquent la peau. La lumière est plus forte ici, le ciel visible à travers une fissure lointaine comme un trait de peinture bleue sur le plafond de glace.
+
+**Narration 2 :**
+Virgil s'arrête à un embranchement. D'un côté, une arche cristalline enjambe un gouffre, un pont de glace naturel à travers lequel on voit le vide. De l'autre, un tunnel étroit grimpe en lacets dans la paroi. "Même choix qu'ailleurs," dit-il. "Rapide et dangereux, ou lent et sûr."
+
+---
+
+**Choix A :** "Le pont. On a déjà perdu trop de temps."
+→ Mène à **P11**
+
+**Choix B :** "Le tunnel. Je préfère avoir de la roche sous mes pieds."
+→ Mène à **P12**
+→ *Effets : Matériel -1 (équipement perdu dans les étranglements du tunnel)*
+
+---
 
 ---
 
@@ -577,39 +389,122 @@ Le chef Glaçard incline la tête avec ce qui ressemble à du respect, puis se d
 
 ---
 
-### P6-A — L'ÉMERGENCE
+### P11 — Le Pont de Cristal
 
-**Narration 1** (298 car.)
-La surface vous accueille avec un vent glacial mais étrangement bienvenu après les heures passées dans les entrailles de la glace, l'immensité blanche de la toundra s'étendant à perte de vue sous un ciel gris et lourd. Tu respires profondément, tes poumons se remplissant d'air pur malgré le froid mordant.
+**Narration 1 :**
+Le pont de cristal s'étend devant vous, une arche naturelle de glace translucide enjambant un gouffre dont le fond se perd dans l'obscurité. Le soleil le traverse et projette des arcs-en-ciel fugaces sur les parois, un spectacle d'une beauté sidérante au-dessus du vide.
 
-**Narration 2** (267 car.)
-Les survivants émergent un à un du gouffre béant, leurs visages marqués par l'épreuve mais illuminés d'un soulagement palpable qui se lit sur chaque trait. Certains s'effondrent à genoux dans la neige, d'autres s'étreignent en silence, les mots inutiles face à l'émotion qui les submerge.
+**Narration 2 :**
+Virgil pose un pied sur le pont et des veines de givre craquellent autour de son talon. Il fait un pas, deux, teste la solidité. "Ça porte. Pour l'instant." Sous la surface transparente, des bulles d'air piégées depuis des millénaires scintillent comme des constellations miniatures.
 
-**Narration 3** (278 car.)
-Virgil fait rapidement le compte des survivants avec son pragmatisme habituel, ses yeux balayant le groupe pour évaluer les blessures et les capacités de chacun. "On a perdu du monde là-dessous, mais on en a sauvé plus que je n'osais l'espérer quand cette glace a cédé sous nos pieds."
-
-**Narration 4** (234 car.)
-Le chef de la sécurité se tourne vers toi, et pour une fois, tu crois percevoir quelque chose qui ressemble à du respect dans son regard habituellement si froid et distant. "Tu as bien mené cette opération, *. Je n'aurais pas fait mieux moi-même."
-
-**Narration 5** (198 car.)
-Le vent se lève autour de vous, soulevant des tourbillons de neige qui dansent comme des fantômes bienveillants venus vous accueillir. Il est temps de rentrer au camp maintenant.
-
-**Narration 6** (167 car.)
-Tu rassembles le groupe d'un geste fatigué. "En route vers le camp. Le plus dur est derrière nous, il ne reste plus que la marche."
+**Narration 3 :**
+Le vent s'engouffre par le gouffre et te fouette le visage. Le pont est large d'à peine deux mètres, sans rambarde, sans prise, juste une courbe de glace pure suspendue entre deux falaises cristallines. Virgil se retourne. "Un à la fois. Pas de mouvements brusques."
 
 ---
 
-**Option 1 : Mener le groupe vers le camp de base**
-- Choix (42 car.) : Prendre la tête de la colonne des survivants
-- Conséquence (498 car.) : Tu te places en tête du groupe épuisé et entames la longue marche vers le camp de base, Virgil fermant la marche derrière comme toujours. La progression est lente mais régulière, chaque pas vous rapprochant de la sécurité et de la chaleur qui vous attendent. Quand les premières tentes apparaissent enfin à l'horizon, un murmure de soulagement parcourt le groupe. Vous avez survécu à l'impossible.
-- Effets : Stabilité Faille -1
-- → FIN A
+**Choix A :** "J'y vais. Un pas après l'autre."
+→ Mène à **P13**
 
-**Option 2 : Laisser Virgil guider pendant que tu soutiens les blessés**
-- Choix (51 car.) : Rester à l'arrière pour veiller sur les plus faibles jusqu'au bout
-- Conséquence (478 car.) : Tu cèdes la tête à Virgil et te places parmi les blessés et les plus faibles, offrant ton épaule à ceux qui peinent à avancer par eux-mêmes. Chaque pas est un combat contre la fatigue et le froid, mais personne n'est abandonné en route. Quand le camp de base apparaît enfin, tu es le<la> dernier<ère> à y entrer, épuisé<e> mais satisfait<e> d'avoir tenu jusqu'au bout.
-- Effets : Stabilité Faille -2, Relation +2
-- → FIN B
+**Choix B :** "Tous les deux, maintenant. On gagnera du temps."
+→ **MORT SUBITE** — Le poids combiné fait céder le pont en son milieu. La glace se fracture en une toile d'araignée de fissures qui s'ouvre d'un coup. Le vide te happe. Les arcs-en-ciel dansent autour de ton corps qui tombe dans le silence.
+
+---
+
+### P12 — Le Passage Étroit
+
+**Narration 1 :**
+Le tunnel s'enfonce dans la paroi de glace en lacets serrés, si étroit par endroits que tu dois te tourner de profil pour progresser. Les parois suintent d'une humidité glacée qui trempe tes vêtements et tes gants, et chaque contact avec la glace te mord les doigts à travers le tissu.
+
+**Narration 2 :**
+Le vent siffle dans les interstices avec un gémissement aigu qui monte et descend, mais les murs de glace solide sont rassurants après la fragilité du gouffre. Virgil progresse devant, ses larges épaules raclant les parois, laissant des traînées de givre sur son manteau.
+
+**Narration 3 :**
+Le passage débouche sur une corniche surplombant un puits vertical baigné de lumière. Au-dessus, des silhouettes bougent, des voix s'appellent. L'équipage de surface. Tu distingues des cordes qui pendent, un mécanisme de poulie improvisé qui se balance dans le vent. Virgil lâche un souffle. "Bingo."
+
+---
+
+**Choix A :** "Appelle-les ! Dis-leur qu'on est là !"
+→ Mène à **P13**
+
+**Choix B :** "Attends. Vérifions que c'est stable avant de signaler notre position."
+→ Mène à **P13**
+
+---
+
+### P13 — La Poulie Craque !
+
+**Narration 1 :**
+Les cris de soulagement fusent d'en haut quand les vôtres vous repèrent. Des cordes descendent, un système de poulie artisanal mais ingénieux monté à la hâte par l'équipage de surface. Le premier groupe de blessés est hissé dans un grincement de câbles et de bois, lentement, mètre par mètre.
+
+**Narration 2 :**
+Le deuxième chargement monte. Le mécanisme grince, les fibres de la corde craquent sous la tension. Virgil observe le système avec un pli entre les sourcils. "Ça tient," dit-il. Mais sa voix manque de conviction. Sous tes pieds, la corniche de glace vibre légèrement à chaque traction.
+
+**Narration 3 :**
+Le troisième groupe est à mi-hauteur quand le bruit arrive. Un craquement sec, comme un os qui se brise. Le support de la poulie cède, des échardes jaillissent, et le chargement s'arrête dans un à-coup brutal qui fait crier ceux qui pendent dans le vide. La corde tient, mais le mécanisme est fichu.
+
+**Narration 4 :**
+Virgil t'attrape par l'épaule. "Écoute-moi. Il reste du monde en bas. Si on démonte notre matériel, nos outils, nos réserves, on peut reconstruire un treuil et les remonter. Mais on arrivera en surface les mains vides." Son regard est dur. "Ou on sauve ceux qui sont déjà montés et on avance."
+
+**Narration 5 :**
+En bas, dans les galeries lumineuses, des voix t'appellent. Des survivants qui ont suivi votre chemin, trop lents, trop blessés pour avoir rejoint le premier convoi. Leurs silhouettes se découpent dans la lumière bleutée des cristaux, petites et fragiles. Virgil attend ta décision.
+
+---
+
+**Choix A :** "On ne laisse personne. Démontez tout, on reconstruit cette poulie."
+→ Mène à **P14**
+→ *Effets : Équipage -2 (les blessés suspendus tombent pendant la reconstruction), Matériel -1*
+
+**Choix B :** "On ne peut pas sauver tout le monde. On sécurise ceux qui sont déjà là."
+→ Mène à **P15**
+→ *Effets : Équipage -2 (abandonnés dans les galeries)*
+
+---
+
+### P14 — Reconstruire la Poulie
+
+**Narration 1 :**
+Tu donnes l'ordre et l'équipage se met au travail. Les outils sont sacrifiés pour servir de pièces de structure, les réserves alimentaires vidées de leurs conteneurs pour fournir du câblage, les vêtements de rechange déchirés en bandes pour renforcer les cordages. Tout y passe.
+
+**Narration 2 :**
+Virgil supervise la construction avec une efficacité glaciale. Ses mains de soldat assemblent le treuil improvisé pendant que tu organises les équipes de secours en bas. La poulie de fortune grince, proteste, mais tient. Le premier chargement de survivants remonte dans un silence tendu.
+
+**Narration 3 :**
+Le processus est long, épuisant, et chaque craquement fait battre ton cœur plus fort. Les visages qui émergent du gouffre sont hagards, gelés, certains en pleurs. Mais ils sont vivants. La question est : combien de matériel es-tu prêt<e> à sacrifier pour les derniers ?
+
+---
+
+**Choix A :** "Tout. Jusqu'au dernier boulon. On reconstruit à la surface."
+→ Mène à **FIN A**
+→ *Effets : Matériel -3*
+
+**Choix B :** "On garde le minimum vital. Ceux qui restent devront attendre les secours."
+→ Mène à **FIN B**
+→ *Effets : Matériel -2*
+
+---
+
+### P15 — Couper les Pertes
+
+**Narration 1 :**
+Tu ordonnes l'arrêt des opérations de sauvetage et les mots te brûlent la gorge en sortant. Les survivants en surface se figent, certains protestent, d'autres détournent le regard. En bas, les voix qui t'appelaient se taisent une à une quand la réalité les rattrape.
+
+**Narration 2 :**
+Virgil coupe la corde endommagée d'un geste net et le câble disparaît dans le gouffre en sifflant. Il ne te regarde pas. Il ne te juge pas. Mais tu vois la mâchoire serrée, les tendons de son cou qui saillent. Il connaît ce type de décision. Il l'a prise en Antarctique, avec ses Dormeurs Blancs.
+
+**Narration 3 :**
+Le groupe se rassemble en surface dans le froid mordant. L'équipage qui attendait là-haut vous accueille avec des couvertures et du café chaud, mais leurs yeux posent la question que personne n'ose formuler. Combien sont remontés ? Et combien sont restés dans les galeries de lumière ?
+
+---
+
+**Choix A :** "On organise un camp et on planifie une mission de secours."
+→ Mène à **FIN C**
+→ *Effets : Équipage -1 (un blessé succombe dans la nuit)*
+
+**Choix B :** "On lève le camp. On ne peut plus rien pour eux."
+→ Mène à **FIN D**
+→ *Effets : Équipage -2*
+
+---
 
 ---
 
@@ -617,106 +512,123 @@ Tu rassembles le groupe d'un geste fatigué. "En route vers le camp. Le plus dur
 
 ---
 
-### FIN A — VICTOIRE SUR LA GLACE
+### FIN A — Les Rescapés
 
-**Narration 1** (295 car.)
-Le camp de base se dresse devant vous. En son centre, un ragoût fume et dégage une douce odeur de viande. Dans les tentes, la lumière des électrolampes produit une chaleur qui s'échappe dans l'air froid. Vous accélérez le pas, pressés de vous reposer après cette épreuve éreintante.
+**Narration finale 1 :**
+Le dernier survivant émerge du gouffre au crépuscule, hissé par les bras fatigués de l'équipage. Virgil est accroupi au bord, les mains en sang à force de tirer sur les cordes. Autour de toi, le matériel est anéanti, les réserves réduites à néant, mais les visages épuisés sont vivants.
 
-**Narration 2** (267 car.)
-Tu franchis le périmètre du camp et t'arrêtes un instant, laissant le soulagement t'envahir par vagues successives alors que la tension des dernières heures quitte enfin tes épaules. Autour de toi, les retrouvailles s'organisent — étreintes silencieuses, larmes qui coulent sur les joues gelées des rescapés.
+**Narration finale 2 :**
+Virgil se relève, s'essuie les mains sur son pantalon et te regarde avec quelque chose qui ressemble à du respect. "On n'a plus rien," dit-il. "Mais on est tous là."
 
-**Narration 3** (289 car.)
-Virgil s'arrête à tes côtés et observe le camp avec une satisfaction qu'il ne cherche même pas à dissimuler pour une fois. "Mission accomplie, *." Dans sa bouche de soldat, ces mots sonnent comme le plus grand des éloges qu'il puisse offrir à quiconque. Il se tourne vers toi avec un demi-sourire rare.
-
-**Narration 4** (234 car.)
-Tu serres dans ta poche l'artefact que les Glaçards t'ont offert — si tu as pris cette route — sa lueur pulsant doucement contre ta cuisse comme un rappel de cette alliance improbable forgée dans les profondeurs de la glace.
-
-**Narration 5** (198 car.)
-Un rayon de soleil perce les nuages pour la première fois depuis des jours, illuminant le camp d'une lumière dorée. Tu lèves le visage vers cette chaleur bienvenue et fermes les yeux un instant.
-
-**FIN** — La toundra a pris son tribut, mais vous lui avez arraché plus de vies qu'elle n'en a prises. Vous êtes sortis victorieux du fond du trou.
+**Bilan :**
+- Type : Victoire — sauvetage maximum
+- Équipage total perdu sur le chemin : -6
+- Matériel total perdu sur le chemin : -7 à -9
+- Stabilité Faille : 0
 
 ---
 
-### FIN B — LE POIDS DES CHOIX
+### FIN B — Le Prix du Sauvetage
 
-**Narration 1** (289 car.)
-Le camp de base apparaît enfin à l'horizon, mais la victoire a un goût amer qui s'attarde sur ta langue malgré le soulagement. Derrière toi, le groupe de survivants avance en silence, chacun portant le poids invisible de ceux qui n'ont pas réussi à sortir du gouffre de glace.
+**Narration finale 1 :**
+La poulie de fortune a tenu bon, mais les derniers survivants restent hors de portée. Tu as sauvé le maximum que le matériel permettait, mais pas tous. Les voix de ceux restés en bas s'éloignent tandis que l'équipage démonte le campement.
 
-**Narration 2** (278 car.)
-Tu franchis le périmètre du camp parmi les derniers marcheurs, tes jambes menaçant de céder à chaque pas. Les regards des autres te suivent, reconnaissants de les avoir sauvés. Mais certains détournent les yeux quand tu croises leur regard, et tu sais qu'ils pensent à ceux qui manquent.
+**Narration finale 2 :**
+Virgil distribue les maigres rations restantes avec une méthode militaire qui ne laisse place à aucune faveur. "On a fait ce qu'on pouvait," dit-il sans te regarder. "C'est déjà plus que la plupart auraient tenté."
 
-**Narration 3** (289 car.)
-Virgil t'attend à l'entrée d'une tente chauffée, un gobelet fumant dans la main qu'il te tend sans un mot. Tu l'acceptes avec des doigts tremblants de fatigue et portes le breuvage à tes lèvres. La chaleur se répand dans ta poitrine et descend jusqu'à ton ventre, dégelant tes muscles un par un.
-
-**Narration 4** (245 car.)
-Le chef de la sécurité s'assoit à côté de toi en silence, son regard perdu dans le vide un long moment. Ses épaules s'affaissent légèrement, une faille rare dans son armure habituelle. Il ne dit rien, et ce silence partagé vaut tous les discours.
-
-**Narration 5** (189 car.)
-Tu serres le gobelet entre tes mains et fixes la vapeur qui s'élève. Quelque part sous la neige, des voix se sont tues pour toujours. Tu ne les oublieras pas.
-
-**FIN** — Vous avez survécu, mais le prix était lourd. La toundra garde ses morts, et leurs visages hanteront tes nuits pendant longtemps.
+**Bilan :**
+- Type : Victoire pyrrhique — sauvetage partiel
+- Équipage total perdu sur le chemin : -7
+- Matériel total perdu sur le chemin : -6 à -8
+- Stabilité Faille : 0
 
 ---
 
-### FIN C — PERDU DANS LA GLACE (Mort technique — accessible depuis P4-A2)
+### FIN C — Le Choix du Commandant
 
-*Cette fin est accessible si le joueur subit trop de dégâts après la chute dans l'eau glacée (PV réduits à 0).*
+**Narration finale 1 :**
+Le camp de secours est installé au bord du gouffre. Tu as déployé une équipe de surveillance qui guette les mouvements en contrebas. Certains survivants sont remontés. D'autres restent portés disparus dans les galeries de glace.
 
-**Narration 1** (298 car.)
-Le froid est devenu ton univers tout entier maintenant, une présence qui engloutit chaque pensée et chaque sensation jusqu'à ce qu'il ne reste plus rien d'autre. Tu ne sens plus tes membres, ne sais plus si tu avances ou si tu tombes dans un néant blanc et silencieux qui t'appelle doucement.
+**Narration finale 2 :**
+La nuit tombe sur la Toundra et les Sang-de-Faille pulsent au loin comme des cœurs battant sous la surface. "On reviendra les chercher," dis-tu, autant pour convaincre les autres que toi-même. Virgil hoche la tête. "Peut-être."
 
-**Narration 2** (267 car.)
-Tu t'effondres dans la neige sans même t'en rendre compte, tes jambes cédant finalement après t'avoir porté<e> si loin à travers cet enfer de glace. Le visage de Virgil apparaît au-dessus de toi, ses lèvres bougeant mais aucun son ne te parvenant à travers le brouillard.
-
-**Narration 3** (278 car.)
-La toundra t'enveloppe de son manteau blanc et silencieux, et tu réalises avec une étrange sérénité que le froid ne mord plus, que la douleur s'est enfin évanouie. C'est presque paisible, cette fin. Tu as sauvé des gens. Tu as fait ce qu'il fallait faire.
-
-**Narration 4** (189 car.)
-Tes yeux se ferment sur l'image du ciel gris de la toundra, et le silence t'accueille comme une vieille amie qui attendait patiemment ton retour.
-
-**FIN** — La glace a réclamé son tribut. Tu rejoins ceux qui dorment pour toujours sous la neige éternelle de la toundra.
+**Bilan :**
+- Type : Pragmatique — pertes acceptées, espoir de secours futur
+- Équipage total perdu sur le chemin : -7 à -8
+- Matériel total perdu sur le chemin : -3 à -5
+- Stabilité Faille : 0
 
 ---
 
-## MÉTRIQUES FINALES
+### FIN D — Les Disparus
 
-| Métrique | Valeur |
-|----------|--------|
-| Péripéties totales | 16 |
-| Chemin joueur (min) | 6 |
-| Chemin joueur (max) | 8 |
-| Fins | 3 |
-| Mort technique | Oui (via P4-A2 si PV insuffisants) |
-| Arcs structurants | 2 (Sauvetage / Glaçards) |
-| Sous-arcs | 4 |
-| Choix dès P1 | Oui (divergence immédiate) |
+**Narration finale 1 :**
+Le convoi reprend sa route dans le silence. Derrière toi, le gouffre reste ouvert comme une blessure dans la plaine de glace, et personne ne se retourne. Les noms de ceux restés en bas ne sont pas prononcés. Pas encore. Ce sera pour plus tard, quand les vivants trouveront la chaleur de les pleurer.
 
----
+**Narration finale 2 :**
+Virgil marche à côté de toi, silencieux. Il ne juge pas. Il avance, comme toujours. La glace efface déjà les traces du campement.
 
-## CHEMINS PRINCIPAUX
-
-### Arc A (Sauvetage humain)
-- **Chemin Est** : P1 → P2-A → P3-A1 → P4-A1 → P5-A1 → P6-A → FIN (7 péripéties)
-- **Chemin Ouest** : P1 → P2-A → P3-A2 → P4-A1 → P5-A1 → P6-A → FIN (7 péripéties)
-- **Chemin risqué** : P1 → P2-A → P3-A2 → P4-A2 → P5-A2 → P6-A → FIN (7 péripéties, mort possible)
-
-### Arc B (Alliance Glaçards)
-- **Chemin pacifique** : P1 → P2-B → P3-B1 → P4-B1 → P5-B → P6-A → FIN (7 péripéties)
-- **Chemin forcé** : P1 → P2-B → P3-B2 → P4-B2 → P5-B → P6-A → FIN (7 péripéties)
+**Bilan :**
+- Type : Désastre — pertes lourdes, moral brisé
+- Équipage total perdu sur le chemin : -8 à -9
+- Matériel total perdu sur le chemin : -3 à -6
+- Stabilité Faille : 0
 
 ---
 
-## BILAN RESSOURCES PAR CHEMIN
+### FIN E — L'Évacuation
 
-| Chemin | Matériel | Équipage | Faille | PV |
-|--------|----------|----------|--------|-----|
-| A Est prudent | -1 | -10+7 = -3 | -1 | 0 |
-| A Ouest prudent | -2 | -10+8 = -2 | -1 | 0 |
-| A risqué | 0 | -10+6 = -4 | -1 | -3 à -6 |
-| B pacifique | 0 | -10+8 = -2 | -1 | 0 |
-| B forcé | -1 | -10+4 = -6 | -2 | 0 |
+**Narration de mort du personnage actif :**
+L'Ourserf te percute avec la force d'un éboulement. Les cornes t'empalent contre la paroi de glace et la douleur est si totale qu'elle efface tout le reste. Tu entends Virgil crier, tu vois les cristaux scintiller une dernière fois dans la lumière, et puis il n'y a plus rien.
+
+**Narration de fuite :**
+Virgil attrape le personnage passif par le col et vous fuyez à travers les galeries comme des dératé<e>s, l'Ourserf mugissant derrière vous. Les murs de glace défilent, les cristaux explosent en reflets aveuglants tandis que vous escaladez, rampez, courez sans vous arrêter.
+
+**Narration finale :**
+L'équipage vous hisse dans un chaos de cris et de mains tendues. Le corps de * reste en bas, dans les galeries de lumière. Personne n'ose redescendre. Virgil s'assoit dans la neige, les yeux sur le trou béant, et récite en silence la table périodique. Son rituel pour chasser les fantômes.
+
+**Bilan :**
+- Type : Évacuation d'urgence — personnage actif mort
+- Équipage total perdu sur le chemin : -6 à -7
+- Matériel total perdu sur le chemin : -3
+- Stabilité Faille : -1 (mort d'un personnage principal)
 
 ---
 
-*Dernière mise à jour : 29 Janvier 2026*
+## RÉCAPITULATIF DES EFFETS PAR CHEMIN
+
+| Chemin | Matériel | Équipage | Stab. | Conforme ? |
+|--------|----------|----------|-------|------------|
+| P1(A)→P2→P3→P4(A)→P6→P11→P13(A)→P14(A)→FIN A | -1-2-0-1-0-3 = **-7** | -3-1-0-2-0 = **-6** | 0 | ✅ |
+| P1(B)→P2→P3→P4(B)→P6→P12→P13(A)→P14(B)→FIN B | -2-1-0-0-1-2 = **-6** | -3-1-0-2-0 = **-6** | 0 | ✅ |
+| P1(B)→P2→P3→P5(A)→P6→P11→P13(B)→P15(A)→FIN C | -2-1-0-0-0-0 = **-3** | -3-2-0-2-1 = **-8** | 0 | ✅ |
+| P1(B)→P2→P3→P5(A)→P6→P12→P13(B)→P15(B)→FIN D | -2-1-0-0-0-0 = **-3** | -3-2-0-2-2 = **-9** | 0 | ✅ |
+| P1(A)→P2→P7→P8(A)→P10→P11→P13(A)→P14(A)→FIN A | -1-0-0-0-1-3 = **-5** | -3-1-0-2-0 = **-6** | 0 | ✅ |
+| P1(B)→P2→P7→P8(B)→P10→P12→P13(B)→P15(B)→FIN D | -2-0-0(-1)-0-0 = **-3** | -3-0-0-2-2 = **-7** | 0 | ✅ |
+| P1(B)→P2→P7→P9(A)→P10→P11→P13(A)→P14(B)→FIN B | -2-0-0-0-1-2 = **-5** | -3-1-0-2-0 = **-6** | 0 | ✅ |
+
+---
+
+## TABLEAU DE VALIDATION
+
+| Péripétie | Entrées | Option A → | Option B → | Option Spé → | Perso requis |
+|-----------|---------|------------|------------|--------------|--------------|
+| P1 | START | P2 | P2 | — | — |
+| P2 | P1 | P3 | P7 | — | — |
+| P3 | P2 | P4 | P5 | P4 (bonus) | Marie |
+| P4 | P3 | P6 | P6 | P6 (artefact) | Marie |
+| P5 | P3 | P6 | MORT SUB. | P6 (propre) | Virgil |
+| P6 | P4, P5 | P11 | P12 | — | — |
+| P7 | P2 | P8 | P9 | — | — |
+| P8 | P7 | P10 | P10 | P10 (safe) | Virgil |
+| P9 | P7 | P10 | FIN E | — | — |
+| P10 | P8, P9 | P11 | P12 | — | — |
+| P11 | P6, P10 | P13 | MORT SUB. | — | — |
+| P12 | P6, P10 | P13 | P13 | — | — |
+| P13 | P11, P12 | P14 | P15 | — | — |
+| P14 | P13 | FIN A | FIN B | — | — |
+| P15 | P13 | FIN C | FIN D | — | — |
+
+---
+
+*Dernière mise à jour : 04 Mars 2026*

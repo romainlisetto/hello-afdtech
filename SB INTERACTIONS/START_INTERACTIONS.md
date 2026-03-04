@@ -84,6 +84,35 @@
 
 ---
 
+## ⛔ CONTRÔLE D'INTÉGRITÉ DES FICHIERS
+
+> **RÈGLE ABSOLUE** : Le SUIVI ne fait pas foi. Seule l'**existence physique des fichiers** compte.
+> Avant chaque transition de phase, vérifier que les livrables attendus **existent réellement** dans les dossiers.
+> Un fichier marqué "validé" dans le SUIVI mais absent du disque = **anomalie bloquante**.
+
+### Protocole de vérification
+
+**À chaque entrée de phase**, le LLM DOIT vérifier l'existence des fichiers pré-requis (via `Glob` ou `ls`) **avant** de commencer le travail. Si un fichier manque → **STOP**, signaler à l'auteur.
+
+| Entrée de phase | Fichiers à vérifier (existence physique) |
+|-----------------|------------------------------------------|
+| Phase 0 | `PERSONNAGES/ENRICHI_[A].md`, `GAMEPLAY_[A].md`, `ENRICHI_[B].md`, `GAMEPLAY_[B].md`, `FICHE_VERITE_[A].md`, `FICHE_VERITE_[B].md` |
+| Phase 1 | `SUIVI/SUIVI_[Paire].md` + (si N1+) `INTERACTIONS/INTERACTIONS_[Paire]_N[x-1]_[PersoA].md` et `…_[PersoB].md` |
+| Phase 2 | `BRIEFS/BRIEF_[Paire]_N[x]_[PersoActif].md` |
+| Phase 3 | `INTERACTIONS/INTERACTIONS_[Paire]_N[x]_[PersoActif].md` |
+| Phase 3.5 | `INTERACTIONS/INTERACTIONS_[Paire]_N[x]_[PersoActif].md` (marqué VALIDÉ) |
+| Phase 1 N+1 | **TOUS** les livrables du niveau N : 2 briefs + 2 fichiers interactions + SUIVI à jour |
+
+### Anomalies → Actions
+
+| Situation | Action |
+|-----------|--------|
+| Fichier manquant alors que le SUIVI dit "validé" | ⛔ **STOP** — Signaler l'incohérence à l'auteur. Ne PAS avancer. |
+| SUIVI dit "non fait" mais fichier existe | Vérifier le contenu, proposer la mise à jour du SUIVI. |
+| Fichier existe mais vide ou corrompu | Traiter comme manquant. |
+
+---
+
 ## Volume de production
 
 | Élément | Quantité |
@@ -162,6 +191,8 @@ Le présent n'existe pas dans la Faille. Cette règle est ABSOLUE et non-négoci
 **50% Passé / 50% Futur** → 3 interactions PASSÉ + 3 interactions FUTUR par palier.
 
 La répartition entre les types (Icarus, Personnelle, Palpitante) est libre. Par exemple : l'interaction Icarus peut être Passé ou Futur selon le palier.
+- **Icarus Passé** : Flashback du crash ou d'un moment à bord avant l'impact (revivre l'événement avec sa conscience actuelle)
+- **Icarus Futur** : L'épave dans le futur — plus dégradée, envahie par la mégastructure, la faune, la végétation alien
 
 ### Progression Icarus (fil conducteur N0→N3)
 
@@ -222,6 +253,8 @@ Alterner entre aventures palpitantes (action, découverte, survie) et aventures 
 ## PHASE -1 : ENRICHISSEMENT (si nécessaire)
 
 > **Pré-requis obligatoire** : Les deux personnages de la paire doivent avoir leur portrait + fiche gameplay ET leur Fiche Vérité avant de commencer.
+
+**Responsable** : L'Auteur
 
 **Vérification** :
 - [ ] `PERSONNAGES/ENRICHI_[PersoA].md` existe ? (portrait)
@@ -317,6 +350,18 @@ Créer/remplir `SUIVI/SUIVI_[Paire].md` :
 
 **Participants** : Le Narratif + Le Mécanique
 
+### ⛔ Contrôle d'intégrité — Entrée Phase 1
+
+> **BLOQUANT** : Vérifier l'existence physique des fichiers AVANT de commencer.
+
+- [ ] `SUIVI/SUIVI_[Paire].md` existe ?
+- [ ] (Si N1+) `INTERACTIONS/INTERACTIONS_[Paire]_N[x-1]_[PersoA].md` existe ?
+- [ ] (Si N1+) `INTERACTIONS/INTERACTIONS_[Paire]_N[x-1]_[PersoB].md` existe ?
+- [ ] (Si N1+) `BRIEFS/BRIEF_[Paire]_N[x-1]_[PersoA].md` existe ?
+- [ ] (Si N1+) `BRIEFS/BRIEF_[Paire]_N[x-1]_[PersoB].md` existe ?
+
+**Si un fichier du niveau précédent manque → STOP. Signaler l'anomalie.**
+
 **Fichiers à lire EN PREMIER** :
 1. `TEMPLATE_INTERACTION.md` - ⚠️ **OBLIGATOIRE** - Structure à respecter pour chaque interaction
 2. `SUIVI/SUIVI_[Paire].md` - Les éléments trans-paliers définis pour cette paire
@@ -393,6 +438,15 @@ Synthèse des 2 contributions en tableau unifié.
 
 **Participant** : Le Conteur
 
+### ⛔ Contrôle d'intégrité — Entrée Phase 2
+
+> **BLOQUANT** : Vérifier l'existence physique du brief AVANT de commencer l'écriture.
+
+- [ ] `BRIEFS/BRIEF_[Paire]_N[x]_[PersoActif].md` existe **physiquement** ?
+- [ ] Le fichier n'est pas vide (contient le tableau des 6 interactions) ?
+
+**Si le brief n'existe pas → STOP. La Phase 1 n'a pas produit son livrable.**
+
 ### ⛔ Checklist d'entrée Phase 2 (AVANT de passer le brief au Conteur)
 
 > Le brief doit être **auto-suffisant**. Vérifier que rien ne manque.
@@ -418,7 +472,7 @@ Synthèse des 2 contributions en tableau unifié.
 
 Le Conteur charge **uniquement** :
 1. **`BRIEFS/BRIEF_[Paire]_N[niveau]_[PersoActif].md`** - Le brief à suivre (contient TOUTES les règles)
-2. **`TEMPLATE_INTERACTION.md`** - Structure exacte du fichier à produire (gabarit de sortie uniquement)
+2. **`GABARIT_INTERACTION.md`** - Structure exacte du fichier à produire (gabarit de sortie uniquement)
 
 Le Conteur n'a PAS besoin de charger STYLE_ECRITURE.md, NIVEAUX_RELATION.md ou les fiches enrichies — tout est condensé dans le brief.
 
@@ -445,6 +499,20 @@ Contient les 6 interactions formatées selon le template.
 
 **Participants** : Le Narratif + Le Mécanique (via checklists)
 
+### ⛔ Contrôle d'intégrité — Entrée Phase 3
+
+> **BLOQUANT** : Vérifier l'existence physique du fichier d'interactions AVANT de valider.
+
+- [ ] `INTERACTIONS/INTERACTIONS_[Paire]_N[x]_[PersoActif].md` existe **physiquement** ?
+- [ ] Le fichier contient bien 6 interactions complètes (pas un fichier vide/partiel) ?
+- [ ] Le brief source existe toujours : `BRIEFS/BRIEF_[Paire]_N[x]_[PersoActif].md` ?
+
+**Si le fichier d'interactions n'existe pas → STOP. La Phase 2 n'a pas produit son livrable.**
+
+> **Checklist maître** : Les checklists ci-dessous sont la **source de vérité unique** pour la validation Phase 3.
+> Elles intègrent les critères bloquants de `TEMPLATE_INTERACTION.md` et `STYLE_ECRITURE.md`.
+> Ces deux fichiers restent disponibles comme **référence détaillée** (exemples, justifications, palette de gestes) mais ne contiennent pas de critères supplémentaires à vérifier.
+
 ### Checklist Narrative
 
 - [ ] Personnage actif "in character" (voix, vocabulaire, tics)
@@ -458,11 +526,18 @@ Contient les 6 interactions formatées selon le template.
 - [ ] Sensorialité (≥3 sens par interaction)
 - [ ] Dialogues vivants (le passif parle, l'actif est dans la scène)
 - [ ] Pas de méta-narration
+- [ ] **⛔ Pas de tirets incisifs** ("—") dans narrations ni conséquences
+- [ ] **⛔ Émotions du passif = corps uniquement** (pas "il ressent", "quelque chose en lui" — seuls ses gestes sont visibles)
+- [ ] **⛔ Dialogues en blocs séparés** (répliques entre guillemets dans un bloc à part, pas mélangées au flux narratif)
+- [ ] **Transport des corps** respecté (corps de l'époque visitée, mémoire/conscience actuelles)
+- [ ] **Rupture de registre** : si présente, vérifier rare (1x max) + justifiée (contexte émotionnel extrême) + signalée par le corps
+- [ ] **Conséquences complètes** : action + réaction du passif + impact visible + image de fin
 
 ### Checklist Mécanique
 
 - [ ] **Quotas ressources respectés** (selon tableau du niveau)
-- [ ] **Amplitudes respectées** (≥2 choix ±2, ≥1 choix ±3 sur 12 choix)
+- [ ] **Amplitudes respectées** (distribution 2 Neutre + 2 Faible + 2 Fort, plages conformes au niveau : N0=±2, N1=±3, N2=±4, N3=±5)
+- [ ] **Échelles propres** : Relation et PV dans leurs limites par niveau
 - [ ] Multi-ressources (≥50% des choix affectent 2+ ressources)
 - [ ] Choix équilibrés (pas de "bon" choix évident, non-manichéens)
 - [ ] **⚠️ Deux ACTIONS par dilemme** (pas de silence/inaction comme choix)
@@ -473,6 +548,7 @@ Contient les 6 interactions formatées selon le template.
 - [ ] Si Stabilité varie : événement PHYSIQUE lié à la Faille (portail s'ouvre/ferme)
 - [ ] Effets ressources LOGIQUES avec l'action décrite
 - [ ] Variation de relation justifiée
+- [ ] **Symétrie** : si un choix affecte N ressources, l'autre affecte ≥N−1
 
 ### Checklist Globale (sur les 6 interactions)
 
@@ -481,10 +557,24 @@ Contient les 6 interactions formatées selon le template.
 - [ ] **Icarus** : 1 seule apparition, zone conforme au palier (N0=intérieur, N1=intermédiaire, N2=périphérie, N3=extérieur)
 - [ ] **Taux de fermeture respecté** : N0=80%, N1=60%, N2=40%, N3=20%
 - [ ] **Alternance narrative** : pas 3 palpitantes d'affilée, pas 2 personnelles consécutives
-- [ ] Archétypes variés (≥3 différents sur 6 interactions)
+- [ ] Archétypes variés (≥3 différents sur 6 interactions, max 2 identiques)
+- [ ] **Tracking péripéties** : Le Mécanique coche les archétypes/variations utilisés dans `BANQUE_PERIPETIES.md`
 - [ ] Variété des lieux et des époques
 - [ ] Totaux ressources équilibrés (gains ≈ pertes)
 - [ ] Brief respecté (lieux, émotions, dilemmes, tensions)
+
+### ⚠️ Qualité d'écriture (corriger — sépare une interaction plate d'une interaction vivante)
+
+- [ ] **Textures/accidents** : ≥1 par interaction, ≥3 sur le niveau (détail intrus, comparaison décalée, micro-moment)
+- [ ] **Tempo varié** : les narrations alternent dense et aéré (pas 4 blocs de même densité)
+- [ ] **Test de présence** : ≥3 narrations sur 6 utilisent un langage corporel 2e personne ("te gifle", "tu sens", "tes mains") plutôt qu'une description de scène 3e personne ("la pièce est", "l'alarme retentit")
+- [ ] **Variété sensorielle** : ≥4 sens différents utilisés sur les 6 interactions (pas vue+ouïe+toucher × 6)
+
+### 💡 Recommandé (améliore la qualité — corriger si facile)
+
+- [ ] **Respiration** : au moins 1 narration sur 4-6 ralentit le rythme (silence, regard, geste lent)
+- [ ] **Accroche** : la dernière phrase de chaque narration appelle la suivante (tension, question, mouvement)
+- [ ] **Longueur cible narrations** : 200-280 car. en moyenne (min 150, max 300)
 
 ### Corrections
 
@@ -494,6 +584,8 @@ Si problèmes détectés :
 3. Nouvelle validation
 
 ### ⛔ Mises à jour post-validation (BLOQUANT)
+
+**Responsable** : L'Auteur
 
 > **OBLIGATOIRE avant de passer au niveau suivant.**
 > Si ces mises à jour ne sont pas faites, le niveau suivant est INTERDIT.
@@ -531,8 +623,21 @@ Si problèmes détectés :
 
 ## PHASE 3.5 : RÉTROSPECTIVE
 
+**Responsable** : Le Narratif + Le Mécanique (ensemble)
+
 > **Après chaque niveau validé, AVANT de commencer le niveau suivant.**
 > Objectif : Capitaliser sur les découvertes de l'écriture pour améliorer le niveau suivant.
+
+### ⛔ Contrôle d'intégrité — Entrée Phase 3.5
+
+> **BLOQUANT** : Vérifier que les fichiers validés existent encore.
+
+- [ ] `INTERACTIONS/INTERACTIONS_[Paire]_N[x]_[PersoA].md` existe et marqué VALIDÉ ?
+- [ ] `INTERACTIONS/INTERACTIONS_[Paire]_N[x]_[PersoB].md` existe et marqué VALIDÉ ?
+- [ ] `BRIEFS/BRIEF_[Paire]_N[x]_[PersoA].md` existe ?
+- [ ] `BRIEFS/BRIEF_[Paire]_N[x]_[PersoB].md` existe ?
+
+**Si un fichier validé a disparu → STOP. Signaler l'anomalie avant de faire la rétrospective.**
 
 ### Questions obligatoires
 
@@ -607,7 +712,8 @@ Notes ajoutées dans `SUIVI/SUIVI_[Paire].md` section "Rétrospectives".
 SB INTERACTIONS/
 ├── START_INTERACTIONS.md         ← Ce fichier (workflow principal)
 ├── NIVEAUX_RELATION.md           ← Référence niveaux
-├── TEMPLATE_INTERACTION.md       ← Template écriture
+├── TEMPLATE_INTERACTION.md       ← Règles mécaniques (Phase 1 + Phase 3)
+├── GABARIT_INTERACTION.md        ← Gabarit de sortie (Phase 2 — Conteur)
 ├── TEMPLATE_BRIEF.md             ← Template brief
 ├── STYLE_ECRITURE.md             ← Guide de style
 ├── BANQUE_PERIPETIES.md          ← Réserve de péripéties variées
@@ -658,29 +764,39 @@ SB INTERACTIONS/
 - [ ] Personnage B enrichi (`ENRICHI_[B].md` + `GAMEPLAY_[B].md`)
 - [ ] Fiche Vérité A créée (`FICHE_VERITE_[A].md`)
 - [ ] Fiche Vérité B créée (`FICHE_VERITE_[B].md`)
+- [ ] 🔍 **CHECK FICHIERS** : les 6 fichiers ci-dessus existent physiquement dans `PERSONNAGES/`
 
 ### Phase 0 — Trans-paliers (une seule fois par paire)
+- [ ] 🔍 **CHECK FICHIERS Phase -1** : `ENRICHI_[A]`, `GAMEPLAY_[A]`, `ENRICHI_[B]`, `GAMEPLAY_[B]`, `FICHE_VERITE_[A]`, `FICHE_VERITE_[B]` existent ?
 - [ ] ⛔ Fiches Vérité consultées
 - [ ] ⛔ Matrice de Cohérence Inter-Paires consultée
 - [ ] Éléments narratifs identifiés et progression P0→P3 définie
 - [ ] SUIVI_GLOBAL.md mis à jour
+- [ ] 🔍 **CHECK LIVRABLE** : `SUIVI/SUIVI_[Paire].md` existe et contient les sections trans-paliers ?
 
 ### Par niveau (répéter pour N0, N1, N2, N3)
 
 **Phase 1 - Conceptualisation (×2 : un brief par personnage actif)**
+- [ ] 🔍 **CHECK FICHIERS** : `SUIVI/SUIVI_[Paire].md` existe ?
+- [ ] 🔍 **(Si N1+) CHECK N-1** : `INTERACTIONS_[Paire]_N[x-1]_[PersoA].md` et `…_[PersoB].md` existent ?
 - [ ] ⛔ Fiches Vérité consultées
 - [ ] Le Narratif : lieux, arcs, émotions, fils rouges, variété (6 interactions)
 - [ ] Le Mécanique : dilemmes, effets, tensions, péripéties, quotas (6 interactions)
 - [ ] Révélations prévues listées dans le brief
 - [ ] Consolidation + **validation auteur**
 - [ ] Brief créé : `BRIEF_[Paire]_N[x]_[PersoActif].md`
+- [ ] 🔍 **CHECK LIVRABLE** : le fichier brief existe physiquement dans `BRIEFS/` ?
 
 **Phase 2 - Écriture**
+- [ ] 🔍 **CHECK FICHIERS** : `BRIEFS/BRIEF_[Paire]_N[x]_[PersoActif].md` existe et non vide ?
 - [ ] Conteur écrit les 6 interactions (Perso A actif) — **uniquement le brief**
 - [ ] Conteur écrit les 6 interactions (Perso B actif) — **uniquement le brief**
 - [ ] Fichiers créés : `INTERACTIONS_[Paire]_N[x]_[PersoActif].md`
+- [ ] 🔍 **CHECK LIVRABLE** : le fichier interactions existe physiquement dans `INTERACTIONS/` ?
 
 **Phase 3 - Validation**
+- [ ] 🔍 **CHECK FICHIERS** : `INTERACTIONS_[Paire]_N[x]_[PersoActif].md` existe et contient 6 interactions ?
+- [ ] 🔍 **CHECK FICHIERS** : le brief source existe encore dans `BRIEFS/` ?
 - [ ] Checklist narrative (cohérence, lore, style, émotions)
 - [ ] Checklist mécanique (équilibre, rejouabilité, ressources, taux fermeture)
 - [ ] Corrections appliquées
@@ -688,8 +804,11 @@ SB INTERACTIONS/
 - [ ] ⛔ Fiche Vérité [Perso B] mise à jour (BLOQUANT)
 - [ ] ⛔ Matrice de Cohérence Inter-Paires mise à jour
 - [ ] Fichier marqué VALIDÉ
+- [ ] 🔍 **CHECK LIVRABLE** : fichier VALIDÉ existe physiquement dans `INTERACTIONS/` ?
 
 **Phase 3.5 - Rétrospective**
+- [ ] 🔍 **CHECK FICHIERS** : les 2 fichiers interactions VALIDÉS existent (`…_[PersoA].md` + `…_[PersoB].md`) ?
+- [ ] 🔍 **CHECK FICHIERS** : les 2 briefs existent (`…_[PersoA].md` + `…_[PersoB].md`) ?
 - [ ] Surprises d'écriture documentées
 - [ ] Découvertes sur les personnages notées
 - [ ] Ajustements pour N+1 listés

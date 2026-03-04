@@ -208,6 +208,8 @@
 
 > Ces lieux ne sont liés à aucun personnage en particulier. Ils fonctionnent pour **toutes les paires**.
 > Les combiner avec un élément personnel du personnage actif.
+>
+> **Temporalité** : Ces lieux sont des **décors d'atmosphère**, pas des époques. Ils doivent être contextualisés en PASSÉ ou FUTUR selon l'interaction. Exemples : un "couloir effondré" peut être un couloir de l'Icarus pendant le crash (PASSÉ) ou un secteur de la mégastructure (FUTUR). Une "cabine à demi-éclairée" peut être une cabine du vaisseau avant le crash (PASSÉ) ou un abri improvisé dans la mégastructure (FUTUR). **Jamais de présent.**
 
 ---
 
