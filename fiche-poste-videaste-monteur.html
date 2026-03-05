@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fiche de poste — Vidéaste / Monteur (Alternance)</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap');
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Montserrat', system-ui, sans-serif;
+            color: #1a1a2e;
+            background: #e8e4ee;
+            line-height: 1.6;
+            font-size: 14px;
+        }
+
+        @media print {
+            body { font-size: 12px; background: #fff; }
+            .page { box-shadow: none; margin: 0; max-width: none; }
+            .doc-header { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+            .no-print { display: none; }
+        }
+
+        .page {
+            max-width: 800px;
+            margin: 2rem auto;
+            background: #fff;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.12);
+            border-radius: 6px;
+            overflow: hidden;
+        }
+
+        /* Header — dark banner */
+        .doc-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            background: linear-gradient(135deg, #0c0c14 0%, #1a1a2e 100%);
+            padding: 2.5rem 3rem 2rem;
+            position: relative;
+        }
+
+        .doc-header::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #A100FF, #ff3278, #00b4ff, #A100FF);
+        }
+
+        .doc-header-left h1 {
+            font-size: 1.6rem;
+            font-weight: 900;
+            color: #ffffff;
+            margin-bottom: 0.4rem;
+            text-transform: uppercase;
+            letter-spacing: 0.02em;
+        }
+
+        .doc-header-left .doc-subtitle {
+            font-size: 0.88rem;
+            color: #b84dff;
+            font-weight: 600;
+        }
+
+        .doc-header-right {
+            text-align: right;
+            font-size: 0.78rem;
+            color: rgba(255,255,255,0.5);
+            line-height: 1.8;
+        }
+
+        .doc-header-right strong {
+            color: rgba(255,255,255,0.85);
+        }
+
+        /* Body content */
+        .doc-body {
+            padding: 2.5rem 3rem 2rem;
+        }
+
+        /* Sections */
+        .section {
+            margin-bottom: 1.8rem;
+        }
+
+        .section-title {
+            font-size: 0.8rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            color: #ffffff;
+            background: #1a1a2e;
+            padding: 0.45rem 1rem;
+            margin: 0 -3rem 0.8rem -3rem;
+            padding-left: 3rem;
+        }
+
+        .section p, .section li {
+            color: #333;
+            font-size: 0.88rem;
+            line-height: 1.7;
+        }
+
+        .section ul {
+            padding-left: 1.5rem;
+        }
+
+        .section li {
+            margin-bottom: 0.3rem;
+        }
+
+        .section li strong {
+            color: #1a1a2e;
+        }
+
+        /* Info grid */
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .info-item {
+            display: flex;
+            gap: 0.5rem;
+            font-size: 0.85rem;
+            padding: 0.4rem 0;
+            border-bottom: 1px solid #f0ecf4;
+        }
+
+        .info-label {
+            font-weight: 700;
+            color: #7c3aed;
+            min-width: 160px;
+            flex-shrink: 0;
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+        }
+
+        .info-value {
+            color: #1a1a2e;
+            font-weight: 500;
+        }
+
+        /* Tags */
+        .tag-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+            margin-top: 0.6rem;
+        }
+
+        .tag {
+            display: inline-block;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.72rem;
+            font-weight: 700;
+            background: #1a1a2e;
+            color: #b84dff;
+            border: none;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+        }
+
+        .tag.soft {
+            background: #f3f0f7;
+            color: #555;
+            border: 1px solid #e0dae8;
+        }
+
+        /* Footer */
+        .doc-footer {
+            background: #0c0c14;
+            padding: 1.2rem 3rem;
+            font-size: 0.75rem;
+            color: rgba(255,255,255,0.4);
+            text-align: center;
+        }
+
+        .doc-footer strong {
+            color: rgba(255,255,255,0.65);
+        }
+    </style>
+</head>
+<body>
+
+<div class="page">
+
+    <!-- EN-TÊTE -->
+    <div class="doc-header">
+        <div class="doc-header-left">
+            <h1>Vidéaste / Monteur</h1>
+            <div class="doc-subtitle">Alternance — Contrat d'apprentissage (M1, 2 ans)</div>
+        </div>
+        <div class="doc-header-right">
+            <strong>AFD.TECH</strong> part of Accenture<br>
+            Direction de la Communication<br>
+            Réf. interne : COM-2026-01
+        </div>
+    </div>
+
+    <div class="doc-body">
+
+    <!-- INFORMATIONS GÉNÉRALES -->
+    <div class="section">
+        <div class="section-title">Informations générales</div>
+        <div class="info-grid">
+            <div class="info-item">
+                <span class="info-label">Intitulé du poste</span>
+                <span class="info-value">Vidéaste / Monteur</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">Type de contrat</span>
+                <span class="info-value">Alternance (apprentissage)</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">Durée</span>
+                <span class="info-value">2 ans</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">Niveau d'études</span>
+                <span class="info-value">Entrée en Master 1</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">Date de prise de poste</span>
+                <span class="info-value">Août 2026</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">Lieu de travail</span>
+                <span class="info-value">Paris (déplacements ponctuels en France)</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">Télétravail</span>
+                <span class="info-value">2 jours par semaine</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">Direction</span>
+                <span class="info-value">Communication</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">Responsable hiérarchique</span>
+                <span class="info-value">Romain Lisetto — Directeur de la Communication</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONTEXTE -->
+    <div class="section">
+        <div class="section-title">Contexte</div>
+        <p>AFD.TECH, entité du groupe Accenture, recherche un(e) vidéaste/monteur(se) en alternance pour renforcer son équipe Communication. Intégré(e) à une équipe à taille humaine et directement rattaché(e) au Directeur de la Communication, le/la candidat(e) interviendra sur l'ensemble de la chaîne de production vidéo pour promouvoir la marque employeur d'AFD.TECH et accompagner les projets de communication d'Accenture.</p>
+    </div>
+
+    <!-- MISSION PRINCIPALE -->
+    <div class="section">
+        <div class="section-title">Mission principale</div>
+        <p>Concevoir, tourner et monter des contenus vidéo professionnels (interviews, captations événementielles, formats réseaux sociaux, contenus internes) en autonomie ou en binôme avec le Directeur de la Communication. Le/la vidéaste gère la chaîne vidéo de bout en bout : de la préparation du tournage au montage final.</p>
+    </div>
+
+    <!-- ACTIVITÉS ET RESPONSABILITÉS -->
+    <div class="section">
+        <div class="section-title">Activités et responsabilités</div>
+        <ul>
+            <li><strong>Captation vidéo</strong> — Tournages terrain (Lumix S5) : interviews collaborateurs, événements corporate, shootings photos, projets créatifs pour les réseaux sociaux et la communication interne.</li>
+            <li><strong>Montage et post-production</strong> — Montage complet sur Adobe Premiere Pro : dérushage, montage narratif, étalonnage, habillage sonore, sous-titrage, exports multi-formats.</li>
+            <li><strong>Mise en scène et direction technique</strong> — Gestion de l'éclairage, de la prise de son et de la mise en scène pour garantir un rendu professionnel.</li>
+            <li><strong>Motion design (secondaire)</strong> — Création d'animations et d'habillages graphiques simples sur After Effects pour enrichir les productions vidéo.</li>
+            <li><strong>Streaming (optionnel)</strong> — Configuration et gestion de lives/webinars via OBS Studio le cas échéant.</li>
+            <li><strong>Supports visuels complémentaires</strong> — Retouches photos (Photoshop), créations graphiques ponctuelles (Illustrator) en appui à l'équipe.</li>
+            <li><strong>Déplacements</strong> — Participation aux événements et tournages sur sites Accenture (Lyon, Paris, Nantes) de manière ponctuelle.</li>
+        </ul>
+    </div>
+
+    <!-- COMPÉTENCES TECHNIQUES REQUISES -->
+    <div class="section">
+        <div class="section-title">Compétences techniques requises</div>
+        <ul>
+            <li><strong>Maîtrise impérative</strong> d'Adobe Premiere Pro (montage, étalonnage, export).</li>
+            <li>Bonnes bases en <strong>tournage</strong> : cadrage, éclairage, prise de son.</li>
+            <li>Connaissances souhaitées en <strong>After Effects</strong> (motion design, habillage).</li>
+            <li>Notions en <strong>Photoshop</strong> et <strong>Illustrator</strong> appréciées.</li>
+            <li><strong>OBS Studio</strong> (streaming/live) : un plus significatif.</li>
+            <li>Sensibilité au <strong>storytelling</strong> et à la narration visuelle.</li>
+            <li>Maîtrise de la <strong>scénarisation</strong> de contenus courts (réseaux sociaux, formats corporate).</li>
+        </ul>
+        <div class="tag-list">
+            <span class="tag">Premiere Pro</span>
+            <span class="tag">After Effects</span>
+            <span class="tag">Photoshop</span>
+            <span class="tag">Illustrator</span>
+            <span class="tag">OBS Studio</span>
+            <span class="tag">Tournage terrain</span>
+            <span class="tag">Scénarisation</span>
+        </div>
+    </div>
+
+    <!-- COMPÉTENCES COMPORTEMENTALES -->
+    <div class="section">
+        <div class="section-title">Compétences comportementales (soft skills)</div>
+        <ul>
+            <li><strong>Storytelling</strong> — Capacité à raconter des histoires engageantes et à structurer un récit visuel.</li>
+            <li><strong>Créativité</strong> — Sens artistique, force de proposition sur les formats et les angles.</li>
+            <li><strong>Autonomie</strong> — Aptitude à gérer un projet vidéo de bout en bout avec un minimum d'encadrement.</li>
+            <li><strong>Curiosité</strong> — Veille sur les tendances vidéo, les nouveaux formats et les outils émergents.</li>
+            <li><strong>Force de proposition</strong> — Esprit d'initiative pour proposer des idées de contenus et améliorer les processus existants.</li>
+        </ul>
+        <div class="tag-list">
+            <span class="tag soft">Storytelling</span>
+            <span class="tag soft">Créativité</span>
+            <span class="tag soft">Autonomie</span>
+            <span class="tag soft">Curiosité</span>
+            <span class="tag soft">Force de proposition</span>
+        </div>
+    </div>
+
+    <!-- FORMATION -->
+    <div class="section">
+        <div class="section-title">Formation souhaitée</div>
+        <p>Étudiant(e) en <strong>Master 1</strong> dans le domaine de l'audiovisuel, de la communication visuelle, du cinéma, du multimédia ou équivalent. Une première expérience (stage, projet personnel, freelance) en production vidéo est fortement appréciée. Un book, showreel ou portfolio en ligne est demandé.</p>
+    </div>
+
+    <!-- CE QUE NOUS OFFRONS -->
+    <div class="section">
+        <div class="section-title">Ce que nous offrons</div>
+        <ul>
+            <li>Intégration au sein d'AFD.TECH part of Accenture et du groupe international Accenture, avec la proximité d'une équipe à taille humaine.</li>
+            <li>Montée en compétences accélérée : exposition à des projets variés (marque employeur, communication interne, événementiel).</li>
+            <li>Accompagnement direct par le Directeur de la Communication tout au long de l'alternance.</li>
+            <li>Possibilité de constituer un showreel solide grâce à la diversité des projets.</li>
+            <li>2 jours de télétravail par semaine.</li>
+            <li>Déplacements ponctuels sur les sites Accenture en France.</li>
+        </ul>
+    </div>
+
+    <!-- CANDIDATURE -->
+    <div class="section">
+        <div class="section-title">Candidature</div>
+        <p>Envoyer <strong>CV + book/showreel</strong> (lien portfolio, site web ou compte Instagram) à :</p>
+        <p style="margin-top: 0.5rem;"><strong>romain.lisetto@accenture.com</strong></p>
+    </div>
+
+    </div><!-- /doc-body -->
+
+    <!-- PIED DE PAGE -->
+    <div class="doc-footer">
+        <strong>AFD.TECH</strong> part of Accenture — Direction de la Communication<br>
+        Document interne — Fiche de poste alternance 2026
+    </div>
+
+</div>
+
+</body>
+</html>
